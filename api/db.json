@@ -1,0 +1,35 @@
+{
+  "transactions": [
+    { "id": 1, "date": "2026-11-28", "name": "Spotify", "category": "Entertainment", "amount": -9.99, "status": "completed" },
+    { "id": 2, "date": "2026-11-27", "name": "Salary", "category": "Income", "amount": 3200, "status": "completed" },
+    { "id": 3, "date": "2026-11-26", "name": "Whole Foods", "category": "Groceries", "amount": -84.5, "status": "completed" },
+    { "id": 4, "date": "2026-11-25", "name": "Electric Co.", "category": "Bills", "amount": -120, "status": "pending" },
+    { "id": 5, "date": "2026-11-24", "name": "Uber", "category": "Transport", "amount": -18.2, "status": "completed" },
+    { "id": 6, "date": "2026-11-23", "name": "Netflix", "category": "Entertainment", "amount": -15.49, "status": "failed" },
+    { "id": 7, "date": "2026-11-22", "name": "Freelance project", "category": "Income", "amount": 450, "status": "pending" },
+    { "id": 8, "date": "2026-11-21", "name": "Pharmacy", "category": "Health", "amount": -32.75, "status": "completed" },
+    { "id": 9, "date": "2026-11-20", "name": "Rent", "category": "Bills", "amount": -1400, "status": "completed" },
+    { "id": 10, "date": "2026-11-19", "name": "Coffee shop", "category": "Food", "amount": -4.8, "status": "completed" }
+  ],
+  "cards": [
+    { "id": 1, "holder": "Rucha", "last4": "4821", "brand": "visa", "expiry": "08/28", "balance": 5240.5, "frozen": false },
+    { "id": 2, "holder": "Rucha", "last4": "1093", "brand": "mastercard", "expiry": "03/27", "balance": 820.0, "frozen": true }
+  ],
+  "invoices": [
+    { "id": 1, "number": "INV-001", "client": "Acme Ltd", "issuedOn": "2026-11-01", "dueOn": "2026-11-30", "amount": 1200, "status": "paid" },
+    { "id": 2, "number": "INV-002", "client": "Globex", "issuedOn": "2026-11-10", "dueOn": "2026-12-10", "amount": 640, "status": "unpaid" },
+    { "id": 3, "number": "INV-003", "client": "Initech", "issuedOn": "2026-10-05", "dueOn": "2026-11-05", "amount": 300, "status": "overdue" }
+  ],
+  "insights": [
+    { "id": 1, "title": "Spending on food is up 12%", "category": "Food", "changePercent": 12, "period": "30d" },
+    { "id": 2, "title": "Bills are on track", "category": "Bills", "changePercent": 0, "period": "30d" },
+    { "id": 3, "title": "Transport spending is down 8%", "category": "Transport", "changePercent": -8, "period": "30d" }
+  ],
+  "summary": {
+    "totalBalance": 6060.5,
+    "income": 3650,
+    "expenses": 1685.73,
+    "savings": 1964.27,
+    "previous": { "totalBalance": 5800, "income": 3200, "expenses": 1700, "savings": 1500 }
+  }
+}
