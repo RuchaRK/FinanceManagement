@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Pizzahut",
+    "expenseType": "Food",
+    "amount": 500,
+    "status": "completed",
+    "date": "2026-11-27"
+  },
+  {
+    "id": 2,
+    "name": "Anmays Bottle and shoes",
+    "expenseType": "Shopping",
+    "amount": 900,
+    "status": "completed",
+    "date": "2026-12-04"
+  },
+  {
+    "id": 3,
+    "name": "Electricity bill",
+    "expenseType": "Bills",
+    "amount": 1800,
+    "status": "pending",
+    "date": "2026-12-05"
+  },
+  {
+    "id": 4,
+    "name": "Metro recharge",
+    "expenseType": "Travel",
+    "amount": 300,
+    "status": "completed",
+    "date": "2026-12-01"
+  },
+  {
+    "id": 5,
+    "name": "Grocery store",
+    "expenseType": "Food",
+    "amount": 2200,
+    "status": "completed",
+    "date": "2026-11-30"
+  },
+  {
+    "id": 6,
+    "name": "Movie tickets",
+    "expenseType": "Entertainment",
+    "amount": 600,
+    "status": "failed",
+    "date": "2026-11-29"
+  }
+]

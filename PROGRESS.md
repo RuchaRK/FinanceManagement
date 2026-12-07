@@ -1,13 +1,13 @@
 # Progress
 
-**0 / 48 done · 0% · Current day: Day 1 · Updated: 2026-12-02**
+**3 / 48 done · 6% · Current day: Day 2 · Updated: 2026-12-07**
 
 ## Days
 | Day | Goal | Status | Date done | Verified how | Notes |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Setup | not started | | | |
-| S1 | Full React setup | not started | | | added 2026-12-02 |
-| A1 | JSON API | not started | | | added 2026-12-02 |
+| 1 | Setup | done | 2026-12-03 | Read App.tsx and index.html; tsc and lint clean; HEAD equals origin/main | formatting in App.tsx still untidy |
+| S1 | Full React setup | done | 2026-12-06 | Files read; tsc (app + node), lint, prettier --check, vite build all clean; she saw table, toggle, form, chart on /hello with clean console | added 2026-12-02. Hello code for Table, Redux, Formik+Zod, Recharts was written for her and explained |
+| A1 | JSON API | done | 2026-12-07 | Files read; tsc and lint clean; JSON parses with matching field names; she saw all 5 /api endpoints return data | added 2026-12-02. She wrote the types and first 2 transactions; rest of data and MSW setup written for her |
 | 2 | Routing + layout | not started | | | |
 | 3 | Base styles | not started | | | |
 | C1 | Tokens and type | not started | | | |
@@ -61,8 +61,10 @@
 ## Slips
 | Day | Slip | Came back? |
 | --- | --- | --- |
+| A1 | Stray capital in a field name (`Amount`, then `cardNUmber`) | yes, same day |
 
 ## Open items
+- 2026-12-07: mock API uses MSW with an `/api` prefix (`/api/transactions`, `/api/dashboard/summary`, ...) so API addresses don't clash with page routes. MSW runs in development only for now; enable it for deploy on Day 41.
 - 2026-12-02: PLAN.md and PROGRESS.md created from the plan doc (project folder was empty). Payment, Saving Plans, Investments, Inbox, Promos are out of scope for v1.
 - 2026-12-02: plan changed at your request: added Day S1 (full React setup) and Day A1 (JSON API) after Day 1. Total is now 48 days.
 - 2026-12-02: Figma link added to PLAN.md with a screen-by-screen map. Still to decide: which Insight Details variant is final.

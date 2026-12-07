@@ -1,0 +1,6 @@
+[
+  { "id": 1, "expenseName": "Food", "amount": 2700, "percent": 10 },
+  { "id": 2, "expenseName": "Bills", "amount": 1800, "percent": -5 },
+  { "id": 3, "expenseName": "Shopping", "amount": 900, "percent": 15 },
+  { "id": 4, "expenseName": "Travel", "amount": 300, "percent": -8 }
+]

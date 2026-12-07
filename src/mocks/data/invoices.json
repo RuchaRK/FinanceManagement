@@ -1,0 +1,46 @@
+[
+  {
+    "id": "INV-001",
+    "customerName": "Sample Cafe",
+    "itemName": ["Coffee beans", "Paper cups"],
+    "itemsQuantity": 12,
+    "discount": 100,
+    "gst": 180,
+    "totalAmount": 1080,
+    "status": "paid",
+    "dueDate": "2026-11-20"
+  },
+  {
+    "id": "INV-002",
+    "customerName": "Demo Books",
+    "itemName": ["Notebooks"],
+    "itemsQuantity": 20,
+    "discount": 0,
+    "gst": 360,
+    "totalAmount": 2360,
+    "status": "waiting",
+    "dueDate": "2026-12-20"
+  },
+  {
+    "id": "INV-003",
+    "customerName": "Test Studio",
+    "itemName": ["Design work"],
+    "itemsQuantity": 1,
+    "discount": 500,
+    "gst": 810,
+    "totalAmount": 5310,
+    "status": "late",
+    "dueDate": "2026-11-10"
+  },
+  {
+    "id": "INV-004",
+    "customerName": "Example Stores",
+    "itemName": ["Gift boxes", "Ribbons"],
+    "itemsQuantity": 30,
+    "discount": 200,
+    "gst": 504,
+    "totalAmount": 3304,
+    "status": "waiting",
+    "dueDate": "2026-12-28"
+  }
+]

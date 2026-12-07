@@ -1,14 +1,87 @@
 # Session log
 
+## 2026-12-07 (Day A1, JSON API)
+**Planned today:**
+- [x] Types: Transaction and Card (src/types/finance.ts)
+- [x] Types: Invoice, Insight, dashboard summary
+- [x] Sample data as JSON files matching the types
+- [x] Serve the 5 endpoints as an API (MSW, /api prefix; she saw 6 transactions; tsc, lint, build clean)
+- [x] Browser check: each endpoint returns data
+
+**Done:** `Transaction`, `Card`, `Invoice`, `Insight`, `DashboardSummary` types written by her and verified (finance.ts read, tsc and lint clean).
+Sample data in src/mocks/data/: she wrote the first 2 transactions; I added 4 more and the other 4 files. Verified: JSON parses, field names match types, prettier clean.
+Day A1 complete: she saw all 5 /api endpoints return data.
+**Stuck on:** nothing
+**Next time start with:** Day 2: add the page routes in route.tsx, then a layout with sidebar and Outlet. Also run prettier on src/types/finance.ts and commit.
+**Learned / slips:** TS union types; JSON rules; types vs runtime validation (her question). Slip: stray capitals in field names.
+
+## 2026-12-06 (Day S1, continued)
+**Planned today:**
+- [x] Delete old src/pages/uiSlice.tsx and store.tsx; tsc and lint clean
+- [x] Redux: toggle on /hello flips open/closed (browser check)
+- [x] Formik + Zod: install, tiny hello use
+- [x] Recharts: one tiny chart
+- [x] ESLint/Prettier + `@/` alias; tsc and lint pass
+
+**Done:** Day S1 complete. Prettier + `@/` alias verified (vite.config.ts, tsconfig.app.json, Hello.tsx read; tsc, lint, prettier --check, vite build clean; /hello fine, console clean).
+Recharts verified (SpendingChart.tsx read, tsc and lint clean, she saw the chart on /hello). Code written for her and explained.
+Redux verified (files read, tsc and lint clean, she saw the toggle flip, console clean). Code was written for her; I explained the slice exports (line 21).
+Formik + Zod verified (NameForm.tsx read, tsc and lint clean, she saw the form work on /hello). Code written for her; I explained where useFormik values/errors/touched come from. No adapter package: safeParse + own validate.
+**Stuck on:** nothing
+**Next time start with:** Day A1: on paper, write the shape of one transaction, card, invoice and insight as TypeScript types (e.g. src/types/), share for review.
+**Learned / slips:** Learned: store/slice/action flow, Formik values/errors/touched, path alias in both Vite and TS. No new slips. Note: reading docs is hard with a toddler, so she prefers code written for her, then explained.
+
+## 2026-12-04 (Day S1, session 2)
+**Planned today:**
+- [ ] TanStack Table exercise: 3rd row (Juice, 300) + "Category" column, then `check`
+- [ ] Redux Toolkit: install, tiny store
+- [ ] Formik + Zod: install, tiny hello use
+- [ ] Recharts: one tiny chart
+- [ ] ESLint/Prettier + `@/` alias; tsc and lint pass
+
+**Done:**
+**Stuck on:**
+**Next time start with:**
+**Learned / slips:**
+
+## 2026-12-04 (Day S1, continued)
+**Planned today:**
+- [x] TanStack Table: verify 2-row table on /hello
+- [ ] Redux Toolkit: install, tiny store
+- [ ] Formik + Zod: install, tiny hello use
+- [ ] Recharts: one tiny chart
+- [ ] ESLint/Prettier + `@/` alias; tsc and lint pass
+
+**Done:** TanStack Table verified (Hello.tsx read, tsc and lint clean, she saw the 2-row table with clean console). Code was written for her earlier; I explained it line by line.
+**Stuck on:** nothing
+**Next time start with:** Table exercise: add a 3rd row (Juice, 300) and a "Category" column on /hello, then `check`. After that Redux Toolkit.
+**Learned / slips:** none new. Note: ask what she wrote herself vs what was written for her before assuming.
+
+## 2026-12-03 (Day S1, full React setup)
+**Planned today:**
+- [x] React Router: install, one hello route
+- [ ] TanStack Query + Table: install, tiny hello use
+- [ ] Redux Toolkit: install, tiny store
+- [ ] Formik + Zod: install, tiny hello use
+- [ ] Recharts: one tiny chart
+- [ ] ESLint/Prettier + `@/` alias; tsc and lint pass
+
+**Done:** React Router verified (files read, tsc and lint clean, she saw "hello world" at /hello)
+TanStack Query half verified (provider in main.tsx, useQuery in Hello.tsx with key, tsc and lint clean, no console warnings per her).
+**Stuck on:** 
+**Next time start with:** (superseded by 2026-12-06) TanStack Table half (v9: check migration guide for hook name), 2-row table on /hello
+**Learned / slips:** missing `key` in list (caught and fixed)
+**Learned / slips:** 
+
 ## 2026-12-02
 **Planned today (Day 1, setup):**
-- [ ] Create a Vite + React + TypeScript project
-- [ ] Clean the template (remove demo code and assets)
-- [ ] Make folders: components, pages, features, hooks, lib, mocks
-- [ ] Set the page title to "Finance Dashboard"
-- [ ] Push to GitHub
+- [x] Create a Vite + React + TypeScript project
+- [x] Clean the template (remove demo code and assets)
+- [x] Make folders: components, pages, features, hooks, lib, mocks
+- [x] Set the page title to "Finance Dashboard"
+- [x] Push to GitHub
 
-**Done:** nothing yet
+**Done:** Day 1 verified (tsc, lint, title, pushed) on 2026-12-03
 **Stuck on:** nothing
-**Next time start with:** first unticked task above
+**Next time start with:** Day S1, install React Router and prove it with a hello route
 **Learned / slips:** none yet
