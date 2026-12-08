@@ -11,7 +11,7 @@ Rule: server data lives in TanStack Query only. UI state lives in Redux.
 - [x] **Day 1, setup:** Vite React TS project, clean template, folders (components, pages, features, hooks, lib, mocks), push to GitHub. Done when: page titled "Finance Dashboard".                    
 - [x] **Day S1, full React setup (added):** Vite + React + TS plus the tools: React Router, TanStack Query + Table, Redux Toolkit, Formik + Zod, Recharts, ESLint/Prettier, path alias `@/`. Each tool installed and proven with a tiny "hello" use. Done when: `npm run dev`, `tsc --noEmit` and `npm run lint` all pass.
 - [x] **Day A1, JSON API (added):** design the data (you decide the structure first), write it as JSON files, serve it as an API. Done when: `GET /transactions`, `/cards`, `/invoices`, `/insights` and `/dashboard/summary` return data in the browser. (Replaces the MSW seed in Day 6; mock login stays there.)
-- [ ] **Day 2, routing:** routes for login, dashboard, transactions, transfer, cards, invoices, insights. Layout with sidebar + header, page in the middle. Done when: sidebar links switch pages.
+- [x] **Day 2, routing:** routes for login, dashboard, transactions, transfer, cards, invoices, insights. Layout with sidebar + header, page in the middle. Done when: sidebar links switch pages.
 - [ ] **Day 3, base styles:** Figma colors, fonts, spacing as CSS variables. Style sidebar and header to match desktop frame.
 
 ## Component library

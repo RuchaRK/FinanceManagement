@@ -1,6 +1,6 @@
 # Progress
 
-**3 / 48 done · 6% · Current day: Day 2 · Updated: 2026-12-08**
+**4 / 48 done · 8% · Current day: Day 3 · Updated: 2026-12-08**
 
 ## Days
 | Day | Goal | Status | Date done | Verified how | Notes |
@@ -8,8 +8,8 @@
 | 1 | Setup | done | 2026-12-03 | Read App.tsx and index.html; tsc and lint clean; HEAD equals origin/main | formatting in App.tsx still untidy |
 | S1 | Full React setup | done | 2026-12-06 | Files read; tsc (app + node), lint, prettier --check, vite build all clean; she saw table, toggle, form, chart on /hello with clean console | added 2026-12-02. Hello code for Table, Redux, Formik+Zod, Recharts was written for her and explained |
 | A1 | JSON API | done | 2026-12-07 | Files read; tsc and lint clean; JSON parses with matching field names; she saw all 5 /api endpoints return data | added 2026-12-02. She wrote the types and first 2 transactions; rest of data and MSW setup written for her |
-| 2 | Routing + layout | in progress | | | |
-| 3 | Base styles | not started | | | |
+| 2 | Routing + layout | done | 2026-12-08 | Layout.tsx and route.tsx read; tsc, lint, prettier clean; she clicked all 6 links, no console errors | revisit nested routes + Outlet |
+| 3 | Base styles | in progress | | | colors done 2026-12-08; font works, needs formatting |
 | C1 | Tokens and type | not started | | | |
 | C2 | Buttons and inputs | not started | | | |
 | C3 | Display pieces | not started | | | |
