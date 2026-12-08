@@ -1,7 +1,9 @@
+import { Layout } from "./pages/Layout";
+
 function App() {
   return (
     <>
-      <h1>Finance Dashboard</h1>
+      <Layout />
     </>
   );
 }

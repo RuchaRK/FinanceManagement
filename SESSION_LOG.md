@@ -1,5 +1,17 @@
 # Session log
 
+## 2026-12-08 (Day 2, routing + layout)
+**Planned today:**
+- [x] Make 7 simple pages (login, dashboard, transactions, transfer, cards, invoices, insights)
+- [x] Add their routes in route.tsx
+- [x] Layout with sidebar, header and Outlet (login stays outside it)
+- [ ] Sidebar links switch pages (browser check)
+
+**Done:** Carried over from last time: prettier clean and commit made. 7 pages written by her (files read; tsc, lint, prettier clean). Routes verified (she saw all pages, no console errors). Layout + Outlet verified (files read; tsc, lint clean; she saw /, /cards, /login correct). 5 sidebar links in place; tsc, lint, prettier clean.
+**Stuck on:** nested routes + Outlet. Attempt: Layout has no Outlet; parent path "/layout"; Outlet used as index child. Showed full route/Layout code after her tries; revisit nested routes next session. Open: Dashboard link missing in Layout.tsx.
+**Next time start with:** add the Dashboard link in src/pages/Layout.tsx, click all 6 links, then `check`.
+**Learned / slips:** Learned: nested routes, Outlet, index route, Link vs <a>. Slips: missing `}`, copied page text.
+
 ## 2026-12-07 (Day A1, JSON API)
 **Planned today:**
 - [x] Types: Transaction and Card (src/types/finance.ts)

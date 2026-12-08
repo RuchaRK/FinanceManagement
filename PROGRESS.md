@@ -1,6 +1,6 @@
 # Progress
 
-**3 / 48 done · 6% · Current day: Day 2 · Updated: 2026-12-07**
+**3 / 48 done · 6% · Current day: Day 2 · Updated: 2026-12-08**
 
 ## Days
 | Day | Goal | Status | Date done | Verified how | Notes |
@@ -8,7 +8,7 @@
 | 1 | Setup | done | 2026-12-03 | Read App.tsx and index.html; tsc and lint clean; HEAD equals origin/main | formatting in App.tsx still untidy |
 | S1 | Full React setup | done | 2026-12-06 | Files read; tsc (app + node), lint, prettier --check, vite build all clean; she saw table, toggle, form, chart on /hello with clean console | added 2026-12-02. Hello code for Table, Redux, Formik+Zod, Recharts was written for her and explained |
 | A1 | JSON API | done | 2026-12-07 | Files read; tsc and lint clean; JSON parses with matching field names; she saw all 5 /api endpoints return data | added 2026-12-02. She wrote the types and first 2 transactions; rest of data and MSW setup written for her |
-| 2 | Routing + layout | not started | | | |
+| 2 | Routing + layout | in progress | | | |
 | 3 | Base styles | not started | | | |
 | C1 | Tokens and type | not started | | | |
 | C2 | Buttons and inputs | not started | | | |
@@ -62,6 +62,8 @@
 | Day | Slip | Came back? |
 | --- | --- | --- |
 | A1 | Stray capital in a field name (`Amount`, then `cardNUmber`) | yes, same day |
+| 2 | Missing closing `}` (Transfer.tsx) | no |
+| 2 | Copied page text not changed (Login.tsx) | no |
 
 ## Open items
 - 2026-12-07: mock API uses MSW with an `/api` prefix (`/api/transactions`, `/api/dashboard/summary`, ...) so API addresses don't clash with page routes. MSW runs in development only for now; enable it for deploy on Day 41.
