@@ -1,0 +1,56 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 192px;
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-4);
+  background-color: var(--green-bg);
+  gap: var(--space-6);
+}
+
+.sidebar a {
+  color: var(--gray);
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  color: var(--green-dark);
+}
+
+.main {
+  flex: 1;
+  padding: var(--space-4);
+}
+
+.header {
+  text-decoration: underline;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.searchStyle {
+  width: 283px;
+  background: var(--gray-line);
+  border-radius: 30px;
+  height: 38px;
+  padding: 8px;
+  opacity: 100%;
+}
+
+.rightHeader {
+  display: flex;
+}
+
+.emptyCircle {
+  padding: 10px;
+  background-color: var(--gray-line);
+  border-radius: 12px;
+  height: 38px;
+  width: 38px;
+  border: 1px solid red;
+}

@@ -1,5 +1,29 @@
 # Session log
 
+## 2026-12-13 (Task A, Transactions page)
+**Planned today:**
+- [ ] Commit the header work
+- [ ] A1: fetch /api/transactions with useQuery; loading + error states; show names
+- [ ] A2: TanStack Table with date, name, category, amount, status
+- [ ] A3: search, then sorting
+
+**Next time start with:** A1.
+
+## 2026-12-09 (Day 3, base styles)
+**Planned today:**
+- [x] Spacing variables in :root (file read; tsc, lint clean)
+- [x] Prettier on index.css + index.html (prettier --check clean)
+- [x] Sidebar links: unused `Link` removed, hover readable (files read; tsc, lint clean). Padding and active style moved to C4 (her choice)
+- [x] Task 1: Header title per page (useLocation + pageTitles map; file read; tsc, lint, prettier clean; she clicked all 6 links, right titles, no console errors; 2026-12-13)
+- [ ] Task 2: Compare browser with Figma, list 5 differences, fix the 3 biggest
+- [ ] Task 3: Sidebar logo + 6 SVG icon components (pulls part of C4 forward; needs her OK)
+- [ ] check, then commit
+
+**Done:** Sidebar task verified: tsc and lint clean, Layout.css read. Prettier verified earlier.
+**Stuck on:** nothing. She found the small tasks too easy, so the rest of Day 3 was made bigger (about 30 min each).
+**Next time start with:** Task 1 (header). Run `npx prettier --write src/pages/Layout.tsx` first (it still fails the format check). Ask her if Task 3 may pull icons forward from C4.
+**Learned / slips:** Learned: calc() needs spaces around + and -, `NavLink`. Slips: unused import, invalid calc with `px` separated, padding only on hover.
+
 ## 2026-12-08 (Day 2, routing + layout)
 **Planned today:**
 - [x] Make 7 simple pages (login, dashboard, transactions, transfer, cards, invoices, insights)

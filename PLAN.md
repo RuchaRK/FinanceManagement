@@ -14,6 +14,8 @@ Rule: server data lives in TanStack Query only. UI state lives in Redux.
 - [x] **Day 2, routing:** routes for login, dashboard, transactions, transfer, cards, invoices, insights. Layout with sidebar + header, page in the middle. Done when: sidebar links switch pages.
 - [ ] **Day 3, base styles:** Figma colors, fonts, spacing as CSS variables. Style sidebar and header to match desktop frame.
 
+> 2026-12-13: Transactions page (Days 7, 9, 11, 12) comes next; rest of Day 3 and C1–C4 are parked for later.
+
 ## Component library
 - [ ] **Day C1, tokens and type:** all 18 colors, heading/body/button styles, font loaded, `/components` page showing them.
 - [ ] **Day C2, buttons and inputs:** Button (primary, secondary, icon, group, disabled, loading), Input, SearchInput, Checkbox, Toggle. Typed props, all states on `/components`.

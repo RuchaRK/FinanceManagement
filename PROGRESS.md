@@ -1,6 +1,6 @@
 # Progress
 
-**4 / 48 done · 8% · Current day: Day 3 · Updated: 2026-12-08**
+**4 / 48 done · 8% · Current day: Day 3 · Updated: 2026-12-13**
 
 ## Days
 | Day | Goal | Status | Date done | Verified how | Notes |
@@ -9,7 +9,7 @@
 | S1 | Full React setup | done | 2026-12-06 | Files read; tsc (app + node), lint, prettier --check, vite build all clean; she saw table, toggle, form, chart on /hello with clean console | added 2026-12-02. Hello code for Table, Redux, Formik+Zod, Recharts was written for her and explained |
 | A1 | JSON API | done | 2026-12-07 | Files read; tsc and lint clean; JSON parses with matching field names; she saw all 5 /api endpoints return data | added 2026-12-02. She wrote the types and first 2 transactions; rest of data and MSW setup written for her |
 | 2 | Routing + layout | done | 2026-12-08 | Layout.tsx and route.tsx read; tsc, lint, prettier clean; she clicked all 6 links, no console errors | revisit nested routes + Outlet |
-| 3 | Base styles | in progress | | | colors done 2026-12-08; font works, needs formatting |
+| 3 | Base styles | in progress | | | colors, font, spacing vars, sidebar, header title done; Task 2 (Figma compare) + icons left |
 | C1 | Tokens and type | not started | | | |
 | C2 | Buttons and inputs | not started | | | |
 | C3 | Display pieces | not started | | | |
@@ -66,6 +66,8 @@
 | 2 | Copied page text not changed (Login.tsx) | no |
 
 ## Open items
+- 2026-12-13: her choice: do Task A (Transactions page: Days 7, 9, 11, 12) before the rest of Day 3 and C1–C4, because CSS tasks were killing motivation. Day 3 Task 2 (Figma compare) and icons are parked, not done.
+- 2026-12-09: sidebar link padding and active style deferred to SidebarLink in C4 (her choice).
 - 2026-12-07: mock API uses MSW with an `/api` prefix (`/api/transactions`, `/api/dashboard/summary`, ...) so API addresses don't clash with page routes. MSW runs in development only for now; enable it for deploy on Day 41.
 - 2026-12-02: PLAN.md and PROGRESS.md created from the plan doc (project folder was empty). Payment, Saving Plans, Investments, Inbox, Promos are out of scope for v1.
 - 2026-12-02: plan changed at your request: added Day S1 (full React setup) and Day A1 (JSON API) after Day 1. Total is now 48 days.
