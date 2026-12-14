@@ -3,11 +3,14 @@
 ## 2026-12-13 (Task A, Transactions page)
 **Planned today:**
 - [ ] Commit the header work
-- [ ] A1: fetch /api/transactions with useQuery; loading + error states; show names
+- [x] A1: useQuery + loading/error + list (file read; tsc, lint, prettier clean; she saw 6 transactions, no errors). Error screen: code read, browser result not reported
 - [ ] A2: TanStack Table with date, name, category, amount, status
 - [ ] A3: search, then sorting
 
-**Next time start with:** A1.
+**Done:** A1 started: she wrote useQuery with queryFn, loading and error states, and a list. Not verified yet (tsc fails: `trans` is any).
+**Stuck on:** nothing blocking. Asked about queryFn, throwing on 404, try/catch, await.
+**Next time start with:** commit A1, then A2 (TanStack Table).
+**Learned / slips:** Learned: useQuery, fetch doesn't reject on 404, when await is needed. Slips: returned JSX from queryFn; implicit any.
 
 ## 2026-12-09 (Day 3, base styles)
 **Planned today:**

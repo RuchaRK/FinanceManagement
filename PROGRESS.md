@@ -59,6 +59,7 @@
 | --- | --- |
 
 ## Slips
+- 2026-12-14 (A1): returned JSX from queryFn instead of throwing; repeat of the 'JSX element returned' slip. Implicit any from untyped response.json().
 | Day | Slip | Came back? |
 | --- | --- | --- |
 | A1 | Stray capital in a field name (`Amount`, then `cardNUmber`) | yes, same day |
