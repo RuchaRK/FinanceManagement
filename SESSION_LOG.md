@@ -4,12 +4,15 @@
 **Planned today:**
 - [ ] Commit the header work
 - [x] A1: useQuery + loading/error + list (file read; tsc, lint, prettier clean; she saw 6 transactions, no errors). Error screen: code read, browser result not reported
-- [ ] A2: TanStack Table with date, name, category, amount, status
-- [ ] A3: search, then sorting
+- [x] A2: TanStack Table, 5 columns (file read; tsc, lint, prettier clean; she saw one table, 6 rows, no errors)
+- [x] A3a: search by name (file read; tsc, lint, prettier clean; she checked match, no match, clear, console; 2026-12-15)
+- [x] A3b: own debounce (files read; tsc, lint, prettier clean; she saw rows update after typing stops)
+- [x] A3c: sorting with asc/desc buttons (file read; tsc, lint, prettier clean; she checked both directions, disabled state, search after sort, console)
 
 **Done:** A1 started: she wrote useQuery with queryFn, loading and error states, and a list. Not verified yet (tsc fails: `trans` is any).
 **Stuck on:** nothing blocking. Asked about queryFn, throwing on 404, try/catch, await.
-**Next time start with:** commit A1, then A2 (TanStack Table).
+**Next time start with:** rewrite useDebounce from blank (5 min); then commit; JS: myFilter. She felt overloaded and demotivated today: keep next session small.
+**Learned / slips:** Learned: useTable (v9), columns, FlexRender, stable empty list. Slip: stray characters in URL string; unsaved file.
 **Learned / slips:** Learned: useQuery, fetch doesn't reject on 404, when await is needed. Slips: returned JSX from queryFn; implicit any.
 
 ## 2026-12-09 (Day 3, base styles)

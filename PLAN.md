@@ -30,11 +30,11 @@ Done when: `/components` shows every piece in all states; later pages only impor
 Done when: log in, log out, and a direct visit to a protected page redirects to login.
 
 ## Week 2: Transactions table
-- [ ] **Day 7, TanStack Query:** provider, fetch transactions with `useQuery`, raw rows, loading and error states.
+- [x] **Day 7, TanStack Query:** provider, fetch transactions with `useQuery`, raw rows, loading and error states.
 - [ ] **Day 8, types and Zod:** `Transaction` type + Zod schema, parse API response, clear error on bad data.
-- [ ] **Day 9, table basics:** TanStack Table with date, name, category, amount, status.
+- [x] **Day 9, table basics:** TanStack Table with date, name, category, amount, status.
 - [ ] **Day 10, pagination:** `page`, `pageSize` in query key; API returns `{ data, meta }`; Prev/Next + page size select.
-- [ ] **Day 11, sorting:** header click sends `sortBy`, `sortOrder`; old rows stay while new load.
+- [x] **Day 11, sorting:** header click sends `sortBy`, `sortOrder`; old rows stay while new load.
 - [ ] **Day 12, search:** debounced search (own debounce), resets to page 1.
 Done when: page, size, sort, search each trigger one API call; no crash on empty result.
 
@@ -82,6 +82,20 @@ Done when: Invoices and Transactions share one table; wrong id shows a friendly 
 - [ ] **Day 41, deploy:** Vercel/Netlify with mock API working; README with screenshots, features, stack, decisions.
 - [ ] **Day 42, buffer and story:** finish slipped work; practice a 2-minute talk.
 Done when: a stranger can open the link on a phone, log in, and use the table.
+
+## Interview training (added 2026-12-16, alongside the project)
+Goal: ready for frontend interviews at product companies. She tries first; hints next; code only if still stuck.
+
+| Track | What | How often |
+|---|---|---|
+| Build | the finance dashboard, then deploy it | 3 sessions a week |
+| JavaScript | map, filter, closures, promises, event loop | 3 x 15 min a week |
+| Recall | rewrite something from a blank page | 5 min at session start |
+| Talk | explain one thing built, in 2 minutes | once a week |
+| Problem solving | easy array and string problems | from Feb 2027, twice a week |
+| Design and mocks | "how would you build this screen?", mock interviews | from Mar 2027 |
+
+First exercise: `myFilter(array, test)` with a `for` loop, no `.filter`.
 
 ## If you fall behind (cut in this order)
 1. Week 7 tests down to two (Zod schema, login form)
