@@ -35,7 +35,7 @@ Done when: log in, log out, and a direct visit to a protected page redirects to 
 - [x] **Day 9, table basics:** TanStack Table with date, name, category, amount, status.
 - [x] **Day 10, pagination:** `page`, `pageSize` in query key; API returns `{ data, meta }`; Prev/Next + page size select.
 - [x] **Day 11, sorting:** header click sends `sortBy`, `sortOrder`; old rows stay while new load.
-- [ ] **Day 12, search:** debounced search (own debounce), resets to page 1.
+- [x] **Day 12, search:** debounced search (own debounce), resets to page 1.
 Done when: page, size, sort, search each trigger one API call; no crash on empty result.
 
 ## Week 3: filters, bulk actions, Redux

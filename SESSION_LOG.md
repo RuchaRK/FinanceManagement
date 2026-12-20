@@ -3,15 +3,15 @@
 ## 2026-12-20 (Day 12, search resets page)
 **Planned today:**
 - [ ] Browser retest: go to page 7, change page size to 6, expect page 1 (5 min)
-- [ ] Day 12: typing in search sends you back to page 1 (20 min)
-- [ ] Typo fix: "No Transactiosn Found" in Transactions.tsx (2 min)
+- [x] Day 12: server-side search + page reset (files read; tsc, lint, prettier clean; she saw it work)
+- [x] Typo fix: No Transactions Found
 - [ ] JS 15 min: `myFilter`
 - [ ] Commit
 
-**Done:**
-**Stuck on:**
-**Next time start with:**
-**Learned / slips:**
+**Done:** useDebounce drill 2 (3 fixes). Day 12 done: search now runs on the mock server.
+**Stuck on:** nothing blocking. Drip-feed Q&A frustrated her: now give one full to-do list, no code, big issues only.
+**Next time start with:** JS `myFilter`; commit (7+ files); remove console.log at Transactions.tsx:71; Clear button should also reset page; drill 3 due 12-22.
+**Learned / slips:** Learned: queryKey as the label that triggers refetch, server-side search with pagination. Slip: client filter on paginated data.
 
 ## 2026-12-16 (Day 10, pagination)
 **Planned today:**
