@@ -7,6 +7,11 @@ export type Transaction = {
   date: string;
 };
 
+export type TransactionsResponse = {
+  data: Transaction[];
+  meta: { total: number };
+};
+
 export type Card = {
   id: number;
   lastFourDigits: string;

@@ -1,5 +1,31 @@
 # Session log
 
+## 2026-12-20 (Day 12, search resets page)
+**Planned today:**
+- [ ] Browser retest: go to page 7, change page size to 6, expect page 1 (5 min)
+- [ ] Day 12: typing in search sends you back to page 1 (20 min)
+- [ ] Typo fix: "No Transactiosn Found" in Transactions.tsx (2 min)
+- [ ] JS 15 min: `myFilter`
+- [ ] Commit
+
+**Done:**
+**Stuck on:**
+**Next time start with:**
+**Learned / slips:**
+
+## 2026-12-16 (Day 10, pagination)
+**Planned today:**
+- [x] Rewrite drill 1 of 3: `useDebounce` from a blank page (file read; tsc, lint clean; 2026-12-17)
+- [x] Day 10a: `page` + `pageSize` state, both in the `queryKey` (file read; tsc, lint, prettier clean; 2026-12-19)
+- [x] Day 10b: URL sends page + pageSize, Prev/Next disabled at ends, mock API slices + returns {data, meta}, page size select resets page to 1 (files read; tsc, lint, prettier clean; she saw 3 rows, Next to page 7, no page-7 crash test result for the fix not reported)
+- [ ] JS 15 min: `myFilter`
+- [ ] Commit
+
+**Done:** 10a + 10b verified by files + checks. 14 more transactions added (20 total). `TransactionsResponse` type added.
+**Stuck on:** nothing blocking. Needed many small steps; handler/meta idea was confusing at first.
+**Next time start with:** quick browser retest (page 7, switch to 6, expect page 1); empty `<h3></h3>` left near the select; JS myFilter; commit.
+**Learned / slips:** Learned: server-side pagination, URL query params, slice formula, `||` vs `??`, reset dependent state. Slips: plain quotes instead of backticks in template string; types pasted inside wrong type; hardcoded last page; `Number(null)` is 0.
+
 ## 2026-12-13 (Task A, Transactions page)
 **Planned today:**
 - [ ] Commit the header work

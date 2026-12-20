@@ -1,6 +1,6 @@
 # Progress
 
-**7 / 48 done · 15% · Current day: Day 3 · Updated: 2026-12-16**
+**8 / 48 done · 17% · Current day: Day 12 (search page reset) · Updated: 2026-12-19**
 
 ## Days
 | Day | Goal | Status | Date done | Verified how | Notes |
@@ -20,7 +20,7 @@
 | 7 | TanStack Query | done | 2026-12-14 | Transactions.tsx read; tsc, lint, prettier clean; she saw 6 transactions | error screen read in code only |
 | 8 | Types + Zod | not started | | | |
 | 9 | Table basics | done | 2026-12-14 | file read; tsc, lint, prettier clean; she saw table with 6 rows, no errors | TanStack Table v9 |
-| 10 | Pagination | not started | | | |
+| 10 | Pagination | done | 2026-12-19 | Files read; tsc, lint, prettier clean; she saw 3 rows/page, Next to page 7 then disabled, select works | page-reset fix read in code, browser retest not reported; server-side {data, meta} |
 | 11 | Sorting | done | 2026-12-16 | file read; tsc, lint, prettier clean; she saw asc/desc buttons work | sorted in the browser; server-side sortBy comes with pagination |
 | 12 | Search | in progress | | | search + own debounce verified 2026-12-15; page reset comes with pagination |
 | 13 | Redux setup | not started | | | |
@@ -68,7 +68,7 @@
 
 ## Open items
 - 2026-12-16: she asked to add interview training to PLAN.md (JavaScript, recall, talk, later problem solving and mocks). Project order unchanged.
-- Rewrite drill (her request): write `useDebounce` from a blank page (wait, cancel, repeat) on 2026-12-16, 2026-12-18 and 2026-12-22. Remind her at session start; tick each.
+- Rewrite drill (her request): write `useDebounce` from a blank page (wait, cancel, repeat) on 2026-12-16, 2026-12-18 and 2026-12-22. Remind her at session start; tick each. [x] 1 done 2026-12-17.
 - 2026-12-13: her choice: do Task A (Transactions page: Days 7, 9, 11, 12) before the rest of Day 3 and C1–C4, because CSS tasks were killing motivation. Day 3 Task 2 (Figma compare) and icons are parked, not done.
 - 2026-12-09: sidebar link padding and active style deferred to SidebarLink in C4 (her choice).
 - 2026-12-07: mock API uses MSW with an `/api` prefix (`/api/transactions`, `/api/dashboard/summary`, ...) so API addresses don't clash with page routes. MSW runs in development only for now; enable it for deploy on Day 41.

@@ -46,5 +46,117 @@
     "amount": 600,
     "status": "failed",
     "date": "2026-11-29"
+  },
+  {
+    "id": 7,
+    "name": "Swiggy order",
+    "expenseType": "Food",
+    "amount": 420,
+    "status": "completed",
+    "date": "2026-12-06"
+  },
+  {
+    "id": 8,
+    "name": "Netflix subscription",
+    "expenseType": "Entertainment",
+    "amount": 649,
+    "status": "completed",
+    "date": "2026-12-02"
+  },
+  {
+    "id": 9,
+    "name": "Uber ride",
+    "expenseType": "Travel",
+    "amount": 350,
+    "status": "completed",
+    "date": "2026-12-07"
+  },
+  {
+    "id": 10,
+    "name": "Pharmacy",
+    "expenseType": "Health",
+    "amount": 780,
+    "status": "completed",
+    "date": "2026-12-03"
+  },
+  {
+    "id": 11,
+    "name": "Water bill",
+    "expenseType": "Bills",
+    "amount": 450,
+    "status": "pending",
+    "date": "2026-12-08"
+  },
+  {
+    "id": 12,
+    "name": "Amazon order",
+    "expenseType": "Shopping",
+    "amount": 1599,
+    "status": "completed",
+    "date": "2026-11-28"
+  },
+  {
+    "id": 13,
+    "name": "Gym membership",
+    "expenseType": "Health",
+    "amount": 2000,
+    "status": "completed",
+    "date": "2026-12-01"
+  },
+  {
+    "id": 14,
+    "name": "Coffee shop",
+    "expenseType": "Food",
+    "amount": 260,
+    "status": "completed",
+    "date": "2026-12-09"
+  },
+  {
+    "id": 15,
+    "name": "Internet bill",
+    "expenseType": "Bills",
+    "amount": 999,
+    "status": "pending",
+    "date": "2026-12-10"
+  },
+  {
+    "id": 16,
+    "name": "Train tickets",
+    "expenseType": "Travel",
+    "amount": 1250,
+    "status": "completed",
+    "date": "2026-11-25"
+  },
+  {
+    "id": 17,
+    "name": "Concert tickets",
+    "expenseType": "Entertainment",
+    "amount": 3500,
+    "status": "failed",
+    "date": "2026-12-11"
+  },
+  {
+    "id": 18,
+    "name": "Clothes store",
+    "expenseType": "Shopping",
+    "amount": 2750,
+    "status": "completed",
+    "date": "2026-11-26"
+  },
+  {
+    "id": 19,
+    "name": "Doctor visit",
+    "expenseType": "Health",
+    "amount": 800,
+    "status": "completed",
+    "date": "2026-12-12"
+  },
+  {
+    "id": 20,
+    "name": "Fuel",
+    "expenseType": "Travel",
+    "amount": 1500,
+    "status": "completed",
+    "date": "2026-12-13"
   }
 ]

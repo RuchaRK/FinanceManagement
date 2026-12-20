@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
-import type { Transaction } from "@/types/finance";
+import type { Transaction, TransactionsResponse } from "@/types/finance";
 import {
   createSortedRowModel,
   rowSortingFeature,
@@ -50,12 +50,17 @@ const columns: Array<ColumnDef<typeof features, Transaction>> = [
 export const Transactions = () => {
   const [searchInput, setSearchInput] = useState("");
 
+  const [page, setPage] = useState(1);
+  const [pageSize, setPageSize] = useState(3);
+
   const debounceSearch = useDebounce(searchInput, 500);
 
   const { data, isError, error, isPending } = useQuery({
-    queryKey: ["transactions"],
-    queryFn: async (): Promise<Transaction[]> => {
-      const response = await fetch("/api/transactions");
+    queryKey: ["transactions", page, pageSize],
+    queryFn: async (): Promise<TransactionsResponse> => {
+      const response = await fetch(
+        `/api/transactions?page=${page}&pageSize=${pageSize}`,
+      );
       if (!response.ok) {
         throw new Error("Request failed");
       }
@@ -63,9 +68,11 @@ export const Transactions = () => {
     },
   });
 
-  const searchedItems = (data ?? emptyList).filter((item) =>
+  const searchedItems = (data?.data ?? emptyList).filter((item) =>
     item.name.toLowerCase().includes(debounceSearch.toLowerCase()),
   );
+
+  const lastPage = Math.ceil((data?.meta.total ?? 0) / pageSize);
 
   const table = useTable({
     features,
@@ -95,47 +102,88 @@ export const Transactions = () => {
       {searchedItems.length === 0 ? (
         <h3>No Transactiosn Found</h3>
       ) : (
-        <table>
-          <thead>
-            {table.getHeaderGroups().map((headerGroup) => (
-              <tr key={headerGroup.id}>
-                {headerGroup.headers.map((header) => (
-                  <th key={header.id}>
-                    {header.isPlaceholder ? null : (
-                      <>
-                        <table.FlexRender header={header} />
-                        <button
-                          disabled={header.column.getIsSorted() === "asc"}
-                          onClick={() => header.column.toggleSorting(false)}
-                        >
-                          🔼
-                        </button>
-                        <button
-                          disabled={header.column.getIsSorted() === "desc"}
-                          onClick={() => header.column.toggleSorting(true)}
-                        >
-                          {" "}
-                          🔽
-                        </button>
-                      </>
-                    )}
-                  </th>
-                ))}
-              </tr>
-            ))}
-          </thead>
-          <tbody>
-            {table.getRowModel().rows.map((row) => (
-              <tr key={row.id}>
-                {row.getAllCells().map((cell) => (
-                  <td key={cell.id}>
-                    <table.FlexRender cell={cell} />
-                  </td>
-                ))}
-              </tr>
-            ))}
-          </tbody>
-        </table>
+        <div>
+          <table>
+            <thead>
+              {table.getHeaderGroups().map((headerGroup) => (
+                <tr key={headerGroup.id}>
+                  {headerGroup.headers.map((header) => (
+                    <th key={header.id}>
+                      {header.isPlaceholder ? null : (
+                        <>
+                          <table.FlexRender header={header} />
+                          <button
+                            disabled={header.column.getIsSorted() === "asc"}
+                            onClick={() => header.column.toggleSorting(false)}
+                          >
+                            🔼
+                          </button>
+                          <button
+                            disabled={header.column.getIsSorted() === "desc"}
+                            onClick={() => header.column.toggleSorting(true)}
+                          >
+                            {" "}
+                            🔽
+                          </button>
+                        </>
+                      )}
+                    </th>
+                  ))}
+                </tr>
+              ))}
+            </thead>
+            <tbody>
+              {table.getRowModel().rows.map((row) => (
+                <tr key={row.id}>
+                  {row.getAllCells().map((cell) => (
+                    <td key={cell.id}>
+                      <table.FlexRender cell={cell} />
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <button
+            disabled={page === 1}
+            onClick={() =>
+              setPage((prev) => {
+                if (prev === 1) {
+                  return 1;
+                }
+                return prev - 1;
+              })
+            }
+          >
+            Previous
+          </button>
+          <button
+            disabled={page === lastPage}
+            onClick={() =>
+              setPage((prev) => {
+                if (prev === lastPage) {
+                  return lastPage;
+                }
+                return prev + 1;
+              })
+            }
+          >
+            Next
+          </button>
+          <label>
+            Select number of rows on each page
+            <select
+              onChange={(e) => {
+                setPageSize(Number(e.target.value));
+                setPage(1);
+              }}
+              value={pageSize}
+            >
+              <option value="3">3</option>
+              <option value="6">6</option>
+            </select>
+          </label>
+        </div>
       )}
     </>
   );

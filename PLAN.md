@@ -33,7 +33,7 @@ Done when: log in, log out, and a direct visit to a protected page redirects to 
 - [x] **Day 7, TanStack Query:** provider, fetch transactions with `useQuery`, raw rows, loading and error states.
 - [ ] **Day 8, types and Zod:** `Transaction` type + Zod schema, parse API response, clear error on bad data.
 - [x] **Day 9, table basics:** TanStack Table with date, name, category, amount, status.
-- [ ] **Day 10, pagination:** `page`, `pageSize` in query key; API returns `{ data, meta }`; Prev/Next + page size select.
+- [x] **Day 10, pagination:** `page`, `pageSize` in query key; API returns `{ data, meta }`; Prev/Next + page size select.
 - [x] **Day 11, sorting:** header click sends `sortBy`, `sortOrder`; old rows stay while new load.
 - [ ] **Day 12, search:** debounced search (own debounce), resets to page 1.
 Done when: page, size, sort, search each trigger one API call; no crash on empty result.
