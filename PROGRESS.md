@@ -21,7 +21,7 @@
 | 8 | Types + Zod | not started | | | |
 | 9 | Table basics | done | 2026-12-14 | file read; tsc, lint, prettier clean; she saw table with 6 rows, no errors | TanStack Table v9 |
 | 10 | Pagination | done | 2026-12-19 | Files read; tsc, lint, prettier clean; she saw 3 rows/page, Next to page 7 then disabled, select works | page-reset fix read in code, browser retest not reported; server-side {data, meta} |
-| 11 | Sorting | done | 2026-12-16 | file read; tsc, lint, prettier clean; she saw asc/desc buttons work | sorted in the browser; server-side sortBy comes with pagination |
+| 11 | Sorting | done | 2026-12-16 | file read; tsc, lint, prettier clean; she saw asc/desc buttons work | server-side sort by name/amount added 2026-12-21 (she saw it work across pages with search) |
 | 12 | Search | done | 2026-12-20 | Files read; tsc, lint, prettier clean; she saw server-side search work across pages | search moved to the mock server (searchData param, filter then slice, meta.total filtered); page resets to 1 on typing |
 | 13 | Redux setup | not started | | | |
 | 14 | Filter state | not started | | | |
@@ -59,6 +59,7 @@
 | --- | --- |
 
 ## Slips
+- 2026-12-21 (sort): compared sortBy (column) with 'asc' (direction); sorted the original data before filtering; `setPage(1)` on search got lost.
 - 2026-12-20 (12): search filtered only the current page's rows in the browser after pagination; moved to server. Also `transactions?.data` on a plain array.
 - 2026-12-14 (A1): returned JSX from queryFn instead of throwing; repeat of the 'JSX element returned' slip. Implicit any from untyped response.json().
 | Day | Slip | Came back? |
@@ -68,6 +69,7 @@
 | 2 | Copied page text not changed (Login.tsx) | no |
 
 ## Open items
+- 2026-12-20: sort is still client-side, so it only sorts the 3 rows on the current page. Needs server-side sort (sortBy + order in URL, queryKey and handler; manual sorting in TanStack Table). Her call: do it next, before Redux (Day 13, tomorrow). DONE 2026-12-21 (tsc, lint, prettier clean; she confirmed 4 browser checks).
 - 2026-12-16: she asked to add interview training to PLAN.md (JavaScript, recall, talk, later problem solving and mocks). Project order unchanged.
 - Rewrite drill (her request): write `useDebounce` from a blank page (wait, cancel, repeat) on 2026-12-16, 2026-12-18 and 2026-12-22. Remind her at session start; tick each. [x] 1 done 2026-12-17. [x] 2 done 2026-12-20 (useDebouncePractise.tsx; tsc, lint, prettier clean; needed 3 fixes: cleanup function, types, example as comment).
 - 2026-12-13: her choice: do Task A (Transactions page: Days 7, 9, 11, 12) before the rest of Day 3 and C1–C4, because CSS tasks were killing motivation. Day 3 Task 2 (Figma compare) and icons are parked, not done.

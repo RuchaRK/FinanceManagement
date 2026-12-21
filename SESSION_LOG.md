@@ -1,16 +1,27 @@
 # Session log
 
+## 2026-12-21 (server-side sort)
+**Planned today:**
+- [x] Server-side sort (tsc, lint, prettier clean; she confirmed 4 browser checks)
+- [ ] Commit (she will do it)
+- [ ] Day 13: Redux setup (if energy)
+
+**Done:** server-side sort. She wrote state, URL, queryKey, handler and disabled condition (given to her); I wrote the header-button layout at her request.
+**Stuck on:** nothing.
+**Next time start with:** Day 13 Redux setup; drill 3 of useDebounce (12-22).
+**Learned / slips:** Learned: `&&` to show conditionally, two-part disabled check. Slips: column vs direction mix-up, lost setPage(1).
+
 ## 2026-12-20 (Day 12, search resets page)
 **Planned today:**
-- [ ] Browser retest: go to page 7, change page size to 6, expect page 1 (5 min)
+- [x] Browser retest: page 7 then page size 6 (her word: done)
 - [x] Day 12: server-side search + page reset (files read; tsc, lint, prettier clean; she saw it work)
 - [x] Typo fix: No Transactions Found
 - [ ] JS 15 min: `myFilter`
-- [ ] Commit
+- [x] Commit (git log: 463997c, tree clean, console.log gone)
 
 **Done:** useDebounce drill 2 (3 fixes). Day 12 done: search now runs on the mock server.
 **Stuck on:** nothing blocking. Drip-feed Q&A frustrated her: now give one full to-do list, no code, big issues only.
-**Next time start with:** JS `myFilter`; commit (7+ files); remove console.log at Transactions.tsx:71; Clear button should also reset page; drill 3 due 12-22.
+**Next time start with:** server-side sort (see Open items), then Day 13 Redux; drill 3 of useDebounce due 12-22; JS myFilter later.
 **Learned / slips:** Learned: queryKey as the label that triggers refetch, server-side search with pagination. Slip: client filter on paginated data.
 
 ## 2026-12-16 (Day 10, pagination)

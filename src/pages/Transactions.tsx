@@ -1,23 +1,12 @@
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import type { Transaction, TransactionsResponse } from "@/types/finance";
-import {
-  createSortedRowModel,
-  rowSortingFeature,
-  sortFns,
-  tableFeatures,
-  useTable,
-  type ColumnDef,
-} from "@tanstack/react-table";
+import { tableFeatures, useTable, type ColumnDef } from "@tanstack/react-table";
 import { useDebounce } from "@/hooks/useDebounce";
 
 const emptyList: Transaction[] = [];
 
-const features = tableFeatures({
-  rowSortingFeature,
-  sortedRowModel: createSortedRowModel(),
-  sortFns,
-});
+const features = tableFeatures({});
 
 const columns: Array<ColumnDef<typeof features, Transaction>> = [
   {
@@ -53,13 +42,24 @@ export const Transactions = () => {
   const [page, setPage] = useState(1);
   const [pageSize, setPageSize] = useState(3);
 
+  const [sortBy, setSortBy] = useState("amount");
+
+  const [sortDirection, setsortDirection] = useState("asc");
+
   const debounceSearch = useDebounce(searchInput, 500);
 
   const { data, isError, error, isPending } = useQuery({
-    queryKey: ["transactions", page, pageSize, debounceSearch],
+    queryKey: [
+      "transactions",
+      page,
+      pageSize,
+      debounceSearch,
+      sortBy,
+      sortDirection,
+    ],
     queryFn: async (): Promise<TransactionsResponse> => {
       const response = await fetch(
-        `/api/transactions?page=${page}&pageSize=${pageSize}&searchData=${debounceSearch}`,
+        `/api/transactions?page=${page}&pageSize=${pageSize}&searchData=${debounceSearch}&sortBy=${sortBy}&sortDirection=${sortDirection}`,
       );
       if (!response.ok) {
         throw new Error("Request failed");
@@ -90,7 +90,10 @@ export const Transactions = () => {
         type="text"
         value={searchInput}
         placeholder="Enter text u need to search for..."
-        onChange={(e) => setSearchInput(e.target.value)}
+        onChange={(e) => {
+          setSearchInput(e.target.value);
+          setPage(1);
+        }}
       />
 
       <button
@@ -112,19 +115,37 @@ export const Transactions = () => {
                     {header.isPlaceholder ? null : (
                       <>
                         <table.FlexRender header={header} />
-                        <button
-                          disabled={header.column.getIsSorted() === "asc"}
-                          onClick={() => header.column.toggleSorting(false)}
-                        >
-                          🔼
-                        </button>
-                        <button
-                          disabled={header.column.getIsSorted() === "desc"}
-                          onClick={() => header.column.toggleSorting(true)}
-                        >
-                          {" "}
-                          🔽
-                        </button>
+                        {(header.column.id === "name" ||
+                          header.column.id === "amount") && (
+                          <>
+                            <button
+                              disabled={
+                                sortBy === header.column.id &&
+                                sortDirection === "asc"
+                              }
+                              onClick={() => {
+                                setsortDirection("asc");
+                                setSortBy(header.column.id);
+                                setPage(1);
+                              }}
+                            >
+                              🔼
+                            </button>
+                            <button
+                              disabled={
+                                sortBy === header.column.id &&
+                                sortDirection === "desc"
+                              }
+                              onClick={() => {
+                                setsortDirection("desc");
+                                setSortBy(header.column.id);
+                                setPage(1);
+                              }}
+                            >
+                              🔽
+                            </button>
+                          </>
+                        )}
                       </>
                     )}
                   </th>
