@@ -1,6 +1,6 @@
 # Progress
 
-**9 / 48 done · 19% · Current day: next is JS myFilter + commit, then Day 13 · Updated: 2026-12-20**
+**10 / 48 done · 21% · Current day: next is Day 14 (filter state) · Updated: 2026-12-21**
 
 ## Days
 | Day | Goal | Status | Date done | Verified how | Notes |
@@ -23,7 +23,7 @@
 | 10 | Pagination | done | 2026-12-19 | Files read; tsc, lint, prettier clean; she saw 3 rows/page, Next to page 7 then disabled, select works | page-reset fix read in code, browser retest not reported; server-side {data, meta} |
 | 11 | Sorting | done | 2026-12-16 | file read; tsc, lint, prettier clean; she saw asc/desc buttons work | server-side sort by name/amount added 2026-12-21 (she saw it work across pages with search) |
 | 12 | Search | done | 2026-12-20 | Files read; tsc, lint, prettier clean; she saw server-side search work across pages | search moved to the mock server (searchData param, filter then slice, meta.total filtered); page resets to 1 on typing |
-| 13 | Redux setup | not started | | | |
+| 13 | Redux setup | done | 2026-12-21 | tsc, lint, prettier clean; Layout read; she saw the sidebar hide and show | slice, store, hooks existed from S1; Layout toggle written for her at her request, redux re-explained |
 | 14 | Filter state | not started | | | |
 | 15 | Filter UI | not started | | | |
 | 16 | Row selection | not started | | | |
@@ -71,7 +71,7 @@
 ## Open items
 - 2026-12-20: sort is still client-side, so it only sorts the 3 rows on the current page. Needs server-side sort (sortBy + order in URL, queryKey and handler; manual sorting in TanStack Table). Her call: do it next, before Redux (Day 13, tomorrow). DONE 2026-12-21 (tsc, lint, prettier clean; she confirmed 4 browser checks).
 - 2026-12-16: she asked to add interview training to PLAN.md (JavaScript, recall, talk, later problem solving and mocks). Project order unchanged.
-- Rewrite drill (her request): write `useDebounce` from a blank page (wait, cancel, repeat) on 2026-12-16, 2026-12-18 and 2026-12-22. Remind her at session start; tick each. [x] 1 done 2026-12-17. [x] 2 done 2026-12-20 (useDebouncePractise.tsx; tsc, lint, prettier clean; needed 3 fixes: cleanup function, types, example as comment).
+- Rewrite drill (her request): write `useDebounce` from a blank page (wait, cancel, repeat) on 2026-12-16, 2026-12-18 and 2026-12-22. Remind her at session start; tick each. [x] 1 done 2026-12-17. [x] 2 done 2026-12-20 (useDebouncePractise.tsx; tsc, lint, prettier clean; needed 3 fixes: cleanup function, types, example as comment). [x] 3 done 2026-12-21 (logic right first try; written as .jsx so no types checked).
 - 2026-12-13: her choice: do Task A (Transactions page: Days 7, 9, 11, 12) before the rest of Day 3 and C1–C4, because CSS tasks were killing motivation. Day 3 Task 2 (Figma compare) and icons are parked, not done.
 - 2026-12-09: sidebar link padding and active style deferred to SidebarLink in C4 (her choice).
 - 2026-12-07: mock API uses MSW with an `/api` prefix (`/api/transactions`, `/api/dashboard/summary`, ...) so API addresses don't clash with page routes. MSW runs in development only for now; enable it for deploy on Day 41.

@@ -39,7 +39,7 @@ Done when: log in, log out, and a direct visit to a protected page redirects to 
 Done when: page, size, sort, search each trigger one API call; no crash on empty result.
 
 ## Week 3: filters, bulk actions, Redux
-- [ ] **Day 13, Redux setup:** store + `ui` slice (sidebar open/closed); header toggle works.
+- [x] **Day 13, Redux setup:** store + `ui` slice (sidebar open/closed); header toggle works.
 - [ ] **Day 14, filter state:** `transactionFilters` slice (status, category, dateFrom, dateTo) feeding the query key.
 - [ ] **Day 15, filter UI:** dropdowns, two date inputs, Clear button.
 - [ ] **Day 16, row selection:** checkboxes, select-all for current page, selected count.

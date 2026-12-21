@@ -3,12 +3,14 @@
 ## 2026-12-21 (server-side sort)
 **Planned today:**
 - [x] Server-side sort (tsc, lint, prettier clean; she confirmed 4 browser checks)
-- [ ] Commit (she will do it)
-- [ ] Day 13: Redux setup (if energy)
+- [x] Commit (git log: 12b5245, tree clean)
+- [x] useDebounce drill 3 (file read; logic right first try)
+- [x] Day 13: Redux setup (checks clean; she saw sidebar hide/show; Layout written at her request)
+- [ ] Commit Day 13
 
 **Done:** server-side sort. She wrote state, URL, queryKey, handler and disabled condition (given to her); I wrote the header-button layout at her request.
-**Stuck on:** nothing.
-**Next time start with:** Day 13 Redux setup; drill 3 of useDebounce (12-22).
+**Stuck on:** Redux flow not solid yet (reducer vs state); she will watch a video.
+**Next time start with:** her 3 answers from the Redux video (where is the value, what asks for a change, what changes it); commit Day 13; then Day 14 (filter state).
 **Learned / slips:** Learned: `&&` to show conditionally, two-part disabled check. Slips: column vs direction mix-up, lost setPage(1).
 
 ## 2026-12-20 (Day 12, search resets page)
