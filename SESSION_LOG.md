@@ -1,5 +1,17 @@
 # Session log
 
+## 2026-12-22 (Day 14a, filters slice)
+**Planned today:**
+- [x] Redux check: store holds value, dispatch asks, reducer changes (walked through; she got 2 and 3 right)
+- [x] Day 14a: slice + store (files read; tsc, lint, prettier clean; she saw 4 empty strings in DevTools)
+- [ ] Day 14b: read filters in Transactions.tsx and add to queryKey
+- [ ] JS 15 min: `myFilter`
+
+**Done:** Day 14a: slice (4 reducers, she wrote 3) + store registration, verified by files, tsc, lint, prettier and DevTools.
+**Stuck on:** store vs slice vs reducer names (explained; she answered the export-default check).
+**Next time start with:** Day 14b: read filters with `useAppSelector` in Transactions.tsx and add to queryKey. Optional: rename `transactionsReducer` and make store key match slice name; JS `myFilter`.
+**Learned / slips:** Learned: state/action/payload, default vs named export, `reducers` vs `reducer`. Slips: created a file with no extension; `Date` type for string inputs; mixed up store and slice.
+
 ## 2026-12-21 (server-side sort)
 **Planned today:**
 - [x] Server-side sort (tsc, lint, prettier clean; she confirmed 4 browser checks)

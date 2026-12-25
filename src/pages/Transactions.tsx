@@ -3,6 +3,8 @@ import { useQuery } from "@tanstack/react-query";
 import type { Transaction, TransactionsResponse } from "@/types/finance";
 import { tableFeatures, useTable, type ColumnDef } from "@tanstack/react-table";
 import { useDebounce } from "@/hooks/useDebounce";
+import { useAppSelector } from "@/hooks/redux";
+import { useDispatch } from "react-redux";
 
 const emptyList: Transaction[] = [];
 
@@ -46,7 +48,17 @@ export const Transactions = () => {
 
   const [sortDirection, setsortDirection] = useState("asc");
 
+  const status = useAppSelector((state) => state.transactionFilter.status);
+
+  const category = useAppSelector((state) => state.transactionFilter.category);
+
+  const dateFrom = useAppSelector((state) => state.transactionFilter.dateFrom);
+
+  const dateTo = useAppSelector((state) => state.transactionFilter.dateTo);
+
   const debounceSearch = useDebounce(searchInput, 500);
+
+  const dispatch = useDispatch();
 
   const { data, isError, error, isPending } = useQuery({
     queryKey: [
@@ -56,6 +68,10 @@ export const Transactions = () => {
       debounceSearch,
       sortBy,
       sortDirection,
+      status,
+      category,
+      dateFrom,
+      dateTo,
     ],
     queryFn: async (): Promise<TransactionsResponse> => {
       const response = await fetch(
