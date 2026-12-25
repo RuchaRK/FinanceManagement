@@ -13,6 +13,10 @@ export const handlers = [
     const searchData = url.searchParams.get("searchData") || "";
     const sortBy = url.searchParams.get("sortBy") || "amount";
     const sortDirection = url.searchParams.get("sortDirection") || "asc";
+    const status = url.searchParams.get("status") || "";
+    const category = url.searchParams.get("category") || "";
+    const dateFrom = url.searchParams.get("dateFrom") || "";
+    const dateTo = url.searchParams.get("dateTo") || "";
 
     const start = (page - 1) * pageSize;
     const end = start + pageSize;
@@ -21,7 +25,23 @@ export const handlers = [
       item.name.toLowerCase().includes(searchData.toLowerCase()),
     );
 
-    const sortedItems = searchedItems.sort((a, b) => {
+    const filteredItems = searchedItems.filter((item) => {
+      if (status !== "" && item.status !== status) {
+        return false;
+      }
+      if (category !== "" && item.expenseType !== category) {
+        return false;
+      }
+      if (dateFrom !== "" && item.date < dateFrom) {
+        return false;
+      }
+      if (dateTo !== "" && item.date > dateTo) {
+        return false;
+      }
+      return true;
+    });
+
+    const sortedItems = filteredItems.sort((a, b) => {
       if (sortBy === "name") {
         if (sortDirection === "asc") {
           return a.name > b.name ? 1 : -1;
@@ -37,7 +57,7 @@ export const handlers = [
 
     return HttpResponse.json({
       data: sortedItems.slice(start, end),
-      meta: { total: searchedItems.length },
+      meta: { total: filteredItems.length },
     });
   }),
   http.get("/api/cards", () => HttpResponse.json(cards)),

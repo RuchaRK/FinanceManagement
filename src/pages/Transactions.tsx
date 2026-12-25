@@ -3,8 +3,13 @@ import { useQuery } from "@tanstack/react-query";
 import type { Transaction, TransactionsResponse } from "@/types/finance";
 import { tableFeatures, useTable, type ColumnDef } from "@tanstack/react-table";
 import { useDebounce } from "@/hooks/useDebounce";
-import { useAppSelector } from "@/hooks/redux";
-import { useDispatch } from "react-redux";
+import { useAppDispatch, useAppSelector } from "@/hooks/redux";
+import {
+  setStatus,
+  setCategory,
+  setDateFrom,
+  setDateTo,
+} from "../features/transactionFilters";
 
 const emptyList: Transaction[] = [];
 
@@ -58,7 +63,7 @@ export const Transactions = () => {
 
   const debounceSearch = useDebounce(searchInput, 500);
 
-  const dispatch = useDispatch();
+  const dispatch = useAppDispatch();
 
   const { data, isError, error, isPending } = useQuery({
     queryKey: [
@@ -75,7 +80,7 @@ export const Transactions = () => {
     ],
     queryFn: async (): Promise<TransactionsResponse> => {
       const response = await fetch(
-        `/api/transactions?page=${page}&pageSize=${pageSize}&searchData=${debounceSearch}&sortBy=${sortBy}&sortDirection=${sortDirection}`,
+        `/api/transactions?page=${page}&pageSize=${pageSize}&searchData=${debounceSearch}&sortBy=${sortBy}&sortDirection=${sortDirection}&status=${status}&category=${category}&dateFrom=${dateFrom}&dateTo=${dateTo}`,
       );
       if (!response.ok) {
         throw new Error("Request failed");
@@ -218,6 +223,62 @@ export const Transactions = () => {
           >
             <option value="3">3</option>
             <option value="6">6</option>
+          </select>
+        </label>
+        <label>
+          Enter start date
+          <input
+            type="date"
+            value={dateFrom}
+            onChange={(e) => {
+              dispatch(setDateFrom(e.target.value));
+              setPage(1);
+            }}
+          />
+        </label>
+        <label>
+          Enter end date
+          <input
+            type="date"
+            value={dateTo}
+            onChange={(e) => {
+              dispatch(setDateTo(e.target.value));
+              setPage(1);
+            }}
+          />
+        </label>
+
+        <label>
+          Status
+          <select
+            onChange={(e) => {
+              dispatch(setStatus(e.target.value));
+              setPage(1);
+            }}
+            value={status}
+          >
+            <option value="">All</option>
+            <option value="completed">Completed</option>
+            <option value="pending">Pending</option>
+          </select>
+        </label>
+
+        <label>
+          Category
+          <select
+            onChange={(e) => {
+              dispatch(setCategory(e.target.value));
+              setPage(1);
+            }}
+            value={category}
+          >
+            <option value="">All</option>
+            <option value="Health">Health</option>
+            <option value="Travel">Travel</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Entertainment">Entertainment</option>
+            <option value="Food">Food</option>
+            <option value="Bills">Bills</option>
           </select>
         </label>
       </div>
