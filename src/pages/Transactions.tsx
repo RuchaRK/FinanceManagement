@@ -64,6 +64,7 @@ export const Transactions = () => {
   const debounceSearch = useDebounce(searchInput, 500);
 
   const dispatch = useAppDispatch();
+  const [checkedIds, setCheckedIds] = useState<number[]>([]);
 
   const { data, isError, error, isPending } = useQuery({
     queryKey: [
@@ -104,6 +105,11 @@ export const Transactions = () => {
   if (isError) {
     return <h2>{error.message} </h2>;
   }
+
+  const pageIds = data.data.map((item) => item.id);
+  const allSelected =
+    pageIds.length > 0 && pageIds.every((id) => checkedIds.includes(id));
+
   return (
     <>
       <label>Search Transactions</label>
@@ -131,11 +137,19 @@ export const Transactions = () => {
           <thead>
             {table.getHeaderGroups().map((headerGroup) => (
               <tr key={headerGroup.id}>
+                <th>
+                  <input
+                    type="checkbox"
+                    checked={allSelected}
+                    onChange={() => setCheckedIds(allSelected ? [] : pageIds)}
+                  />
+                </th>
                 {headerGroup.headers.map((header) => (
                   <th key={header.id}>
                     {header.isPlaceholder ? null : (
                       <>
                         <table.FlexRender header={header} />
+
                         {(header.column.id === "name" ||
                           header.column.id === "amount") && (
                           <>
@@ -177,6 +191,19 @@ export const Transactions = () => {
           <tbody>
             {table.getRowModel().rows.map((row) => (
               <tr key={row.id}>
+                <td>
+                  <input
+                    type="checkbox"
+                    checked={checkedIds.includes(row.original.id)}
+                    onChange={() =>
+                      setCheckedIds((prev) =>
+                        prev.includes(row.original.id)
+                          ? prev.filter((id) => id !== row.original.id)
+                          : [...prev, row.original.id],
+                      )
+                    }
+                  />
+                </td>
                 {row.getAllCells().map((cell) => (
                   <td key={cell.id}>
                     <table.FlexRender cell={cell} />
@@ -281,6 +308,18 @@ export const Transactions = () => {
             <option value="Bills">Bills</option>
           </select>
         </label>
+        <button
+          onClick={() => {
+            dispatch(setStatus(""));
+            dispatch(setCategory(""));
+            dispatch(setDateFrom(""));
+            dispatch(setDateTo(""));
+            setPage(1);
+          }}
+        >
+          Clear filter
+        </button>
+        <h3>{checkedIds.length} rows selected.</h3>
       </div>
     </>
   );

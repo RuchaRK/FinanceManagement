@@ -1,6 +1,6 @@
 # Progress
 
-**10 / 48 done · 21% · Current day: next is Day 14 (filter state) · Updated: 2026-12-21**
+**13 / 48 done · 27% · Current day: next is Day 17 (bulk actions) · Updated: 2026-12-26**
 
 ## Days
 | Day | Goal | Status | Date done | Verified how | Notes |
@@ -24,9 +24,9 @@
 | 11 | Sorting | done | 2026-12-16 | file read; tsc, lint, prettier clean; she saw asc/desc buttons work | server-side sort by name/amount added 2026-12-21 (she saw it work across pages with search) |
 | 12 | Search | done | 2026-12-20 | Files read; tsc, lint, prettier clean; she saw server-side search work across pages | search moved to the mock server (searchData param, filter then slice, meta.total filtered); page resets to 1 on typing |
 | 13 | Redux setup | done | 2026-12-21 | tsc, lint, prettier clean; Layout read; she saw the sidebar hide and show | slice, store, hooks existed from S1; Layout toggle written for her at her request, redux re-explained |
-| 14 | Filter state | not started | | | |
-| 15 | Filter UI | not started | | | |
-| 16 | Row selection | not started | | | |
+| 14 | Filter state | done | 2026-12-25 | Files read; tsc, lint, prettier clean; slice + store + queryKey; DevTools showed 4 empty strings; she saw filters work | filters sent to the mock API (handlers.ts), page resets to 1; commits 8755996, efe760b |
+| 15 | Filter UI | done | 2026-12-25 | Files read; tsc, lint, prettier clean; she saw status, category, dates, Bills work | Clear button for the filters not built yet |
+| 16 | Row selection | done | 2026-12-26 | tsc, lint, prettier clean; no console.log; she reported all 3 browser checks pass | select-all written for her at her request; header click clears other pages' ticks (simplified on her request) |
 | 17 | Bulk actions | not started | | | |
 | 18 | Notifications | not started | | | |
 | 19 | Dashboard layout | not started | | | |
@@ -59,6 +59,7 @@
 | --- | --- |
 
 ## Slips
+- 2026-12-25 (14/15): `null` vs `""` after a default change; `||` where `&&` was needed; `onClick` on select/input instead of `onChange`; file created with no `.ts` extension; `value="bills"` vs data `"Bills"` (case mismatch); `push[...]` instead of `push(...)`.
 - 2026-12-21 (sort): compared sortBy (column) with 'asc' (direction); sorted the original data before filtering; `setPage(1)` on search got lost.
 - 2026-12-20 (12): search filtered only the current page's rows in the browser after pagination; moved to server. Also `transactions?.data` on a plain array.
 - 2026-12-14 (A1): returned JSX from queryFn instead of throwing; repeat of the 'JSX element returned' slip. Implicit any from untyped response.json().

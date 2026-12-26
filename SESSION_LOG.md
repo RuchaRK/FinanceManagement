@@ -1,5 +1,30 @@
 # Session log
 
+## 2026-12-26 (Day 16, row selection)
+**Planned today:**
+- [ ] Tidy: move `myFilter.jsx` out of `src/pages`, commit pending files
+- [x] Clear filters button (file read; she added it; tsc, lint, prettier clean)
+- [x] Day 16 part 1: row checkboxes + `checkedIds` (written for her at her request; tsc, lint, prettier clean; browser check not reported)
+- [x] Day 16 select-all + count (she added the count; all browser checks pass)
+
+**Also:** select-all header checkbox finished by me when she asked me to fix a type error (tsc, lint, prettier clean; browser check not reported).
+**Done:** Clear filters button; row checkbox and typed `checkedIds` state added by me when she asked.
+**Stuck on:** select-all (she was overwhelmed by how much she learned; reassured, plan unchanged).
+**Next time start with:** commit Day 16; then Day 17 (bulk delete with `useMutation`).
+**Learned / slips:** Learned: `useState<number[]>`, `row.original.id` vs `cell.id`, toggle with `prev` and `filter`. Slips: untyped `useState([])`, `cell.id` as the row id, checkbox per cell.
+
+## 2026-12-25 (Days 14 and 15, filters)
+**Planned today:**
+- [x] Day 14b: filters in queryKey (files read; tsc, lint, prettier clean)
+- [x] Day 15: dropdowns + date inputs + handler filtering (she saw all filters and Bills work)
+- [x] Commit (git log: 8755996, efe760b, tree clean)
+- [x] JS 15 min: `myFilter` (ran it: [3,4], [], [] all correct)
+
+**Done:** Days 14 and 15. `myFilter` written by her. Filters flow: dropdown, dispatch, slice, queryKey, URL, mock handler.
+**Stuck on:** null vs empty string edge cases; she was frustrated by drip-fed fixes, so one full list worked better.
+**Next time start with:** move `myFilter.jsx` out of `src/pages` (scratch file), then a Clear filters button (small, optional), then Day 16 (row selection).
+**Learned / slips:** Learned: reject-early filter pattern, `|| ""` default, `onChange` for inputs. Slips: null vs "", `||` vs `&&`, case mismatch in option value, `push[...]` instead of `push(...)`.
+
 ## 2026-12-22 (Day 14a, filters slice)
 **Planned today:**
 - [x] Redux check: store holds value, dispatch asks, reducer changes (walked through; she got 2 and 3 right)
