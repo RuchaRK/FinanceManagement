@@ -11,6 +11,8 @@ import {
   setDateTo,
 } from "../features/transactionFilters";
 
+import { useMutation, useQueryClient } from "@tanstack/react-query";
+
 const emptyList: Transaction[] = [];
 
 const features = tableFeatures({});
@@ -96,6 +98,24 @@ export const Transactions = () => {
     features,
     columns,
     data: data?.data ?? emptyList,
+  });
+
+  const queryClient = useQueryClient();
+
+  const deleteMutation = useMutation({
+    mutationFn: async (ids: number[]) => {
+      const response = await fetch("/api/transactions", {
+        method: "DELETE",
+        body: JSON.stringify(ids),
+      });
+      if (!response.ok) {
+        throw new Error("Delete Failed");
+      }
+    },
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: ["transactions"] });
+      setCheckedIds([]);
+    },
   });
 
   if (isPending) {
@@ -320,6 +340,13 @@ export const Transactions = () => {
           Clear filter
         </button>
         <h3>{checkedIds.length} rows selected.</h3>
+        <button
+          disabled={checkedIds.length === 0 || deleteMutation.isPending}
+          onClick={() => deleteMutation.mutate(checkedIds)}
+        >
+          {" "}
+          Delete the selected rows.
+        </button>
       </div>
     </>
   );

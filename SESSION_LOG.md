@@ -10,7 +10,8 @@
 **Also:** select-all header checkbox finished by me when she asked me to fix a type error (tsc, lint, prettier clean; browser check not reported).
 **Done:** Clear filters button; row checkbox and typed `checkedIds` state added by me when she asked.
 **Stuck on:** select-all (she was overwhelmed by how much she learned; reassured, plan unchanged).
-**Next time start with:** commit Day 16; then Day 17 (bulk delete with `useMutation`).
+**Day 17 part 1:** bulk delete works (she wrote the handler and button; `useMutation` shown at her request; she saw it work). Status change left.
+**Next time start with:** rewrite `useMutation` delete from a blank file, 10 min; then commit. She felt stressed about needing help and interviews.
 **Learned / slips:** Learned: `useState<number[]>`, `row.original.id` vs `cell.id`, toggle with `prev` and `filter`. Slips: untyped `useState([])`, `cell.id` as the row id, checkbox per cell.
 
 ## 2026-12-25 (Days 14 and 15, filters)

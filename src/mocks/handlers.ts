@@ -5,7 +5,19 @@ import invoices from "./data/invoices.json";
 import summary from "./data/summary.json";
 import transactions from "./data/transactions.json";
 
+let allTransactions = transactions;
 export const handlers = [
+  http.delete("/api/transactions", async ({ request }) => {
+    const idsToDelete = (await request.json()) as number[];
+    allTransactions = allTransactions.filter(
+      (item) => !idsToDelete.includes(item.id),
+    );
+
+    return HttpResponse.json({
+      message: "Selected items are deleted",
+    });
+  }),
+
   http.get("/api/transactions", ({ request }) => {
     const url = new URL(request.url);
     const page = Number(url.searchParams.get("page")) || 1;
@@ -21,7 +33,7 @@ export const handlers = [
     const start = (page - 1) * pageSize;
     const end = start + pageSize;
 
-    const searchedItems = transactions.filter((item) =>
+    const searchedItems = allTransactions.filter((item) =>
       item.name.toLowerCase().includes(searchData.toLowerCase()),
     );
 
