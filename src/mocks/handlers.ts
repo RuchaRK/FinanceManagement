@@ -6,6 +6,7 @@ import summary from "./data/summary.json";
 import transactions from "./data/transactions.json";
 
 let allTransactions = transactions;
+
 export const handlers = [
   http.delete("/api/transactions", async ({ request }) => {
     const idsToDelete = (await request.json()) as number[];
@@ -15,6 +16,20 @@ export const handlers = [
 
     return HttpResponse.json({
       message: "Selected items are deleted",
+    });
+  }),
+
+  http.patch("/api/transactions", async ({ request }) => {
+    const { ids, status } = (await request.json()) as {
+      ids: number[];
+      status: string;
+    };
+    allTransactions = allTransactions.map((item) =>
+      ids.includes(item.id) ? { ...item, status } : item,
+    );
+
+    return HttpResponse.json({
+      message: "Selected items are updated",
     });
   }),
 

@@ -1,5 +1,12 @@
 # Session log
 
+## 2026-12-27 (Day 17 done)
+**Planned today:**
+- [x] Bulk status change (tsc, lint, prettier clean; she saw it work)
+**Done:** Day 17. She wrote most of `completeMutation`; type fix and button added for her.
+**Stuck on:** feeling heavy about code, time, interviews. Keep steps tiny.
+**Next time start with:** commit; then one small recall of `useMutation` (NOTES.md). Day 18 only if she wants.
+
 ## 2026-12-26 (Day 16, row selection)
 **Planned today:**
 - [ ] Tidy: move `myFilter.jsx` out of `src/pages`, commit pending files

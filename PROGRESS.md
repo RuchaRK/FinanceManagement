@@ -1,6 +1,6 @@
 # Progress
 
-**13 / 48 done · 27% · Current day: next is Day 17 (bulk actions) · Updated: 2026-12-26**
+**14 / 48 done · 29% · Current day: next is Day 18 (notifications) · Updated: 2026-12-27**
 
 ## Days
 | Day | Goal | Status | Date done | Verified how | Notes |
@@ -27,7 +27,7 @@
 | 14 | Filter state | done | 2026-12-25 | Files read; tsc, lint, prettier clean; slice + store + queryKey; DevTools showed 4 empty strings; she saw filters work | filters sent to the mock API (handlers.ts), page resets to 1; commits 8755996, efe760b |
 | 15 | Filter UI | done | 2026-12-25 | Files read; tsc, lint, prettier clean; she saw status, category, dates, Bills work | Clear button for the filters not built yet |
 | 16 | Row selection | done | 2026-12-26 | tsc, lint, prettier clean; no console.log; she reported all 3 browser checks pass | select-all written for her at her request; header click clears other pages' ticks (simplified on her request) |
-| 17 | Bulk actions | not started | | | |
+| 17 | Bulk actions | done | 2026-12-27 | tsc, lint, prettier clean; she saw bulk delete and status change work | mock handlers partly written for her; useMutation shown, she wrote most of the status one |
 | 18 | Notifications | not started | | | |
 | 19 | Dashboard layout | not started | | | |
 | 20 | KPI cards | not started | | | |

@@ -43,7 +43,7 @@ Done when: page, size, sort, search each trigger one API call; no crash on empty
 - [x] **Day 14, filter state:** `transactionFilters` slice (status, category, dateFrom, dateTo) feeding the query key.
 - [x] **Day 15, filter UI:** dropdowns, two date inputs, Clear button.
 - [x] **Day 16, row selection:** checkboxes, select-all for current page, selected count.
-- [ ] **Day 17, bulk actions:** bulk delete and status change with `useMutation`, invalidate query.
+- [x] **Day 17, bulk actions:** bulk delete and status change with `useMutation`, invalidate query.
 - [ ] **Day 18, notifications:** `notifications` slice, toasts for success/error. Review week.
 Done when: filter, select, bulk action, see a message. Explain TanStack Query vs Redux.
 

@@ -118,6 +118,22 @@ export const Transactions = () => {
     },
   });
 
+  const completeMutation = useMutation({
+    mutationFn: async (ids: number[]) => {
+      const response = await fetch("/api/transactions", {
+        method: "PATCH",
+        body: JSON.stringify({ ids, status: "completed" }),
+      });
+      if (!response.ok) {
+        throw new Error("Changing status failed");
+      }
+    },
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: ["transactions"] });
+      setCheckedIds([]);
+    },
+  });
+
   if (isPending) {
     return <h2> Loading ♻️♻️♻️ .....</h2>;
   }
@@ -346,6 +362,12 @@ export const Transactions = () => {
         >
           {" "}
           Delete the selected rows.
+        </button>
+        <button
+          disabled={checkedIds.length === 0 || completeMutation.isPending}
+          onClick={() => completeMutation.mutate(checkedIds)}
+        >
+          Mark as completed
         </button>
       </div>
     </>
