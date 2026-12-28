@@ -1,6 +1,6 @@
 # Progress
 
-**14 / 48 done · 29% · Current day: next is Day 18 (notifications) · Updated: 2026-12-27**
+**15 / 48 done · 31% · Current day: next is Day 19 (dashboard layout) · Updated: 2026-12-27**
 
 ## Days
 | Day | Goal | Status | Date done | Verified how | Notes |
@@ -28,7 +28,7 @@
 | 15 | Filter UI | done | 2026-12-25 | Files read; tsc, lint, prettier clean; she saw status, category, dates, Bills work | Clear button for the filters not built yet |
 | 16 | Row selection | done | 2026-12-26 | tsc, lint, prettier clean; no console.log; she reported all 3 browser checks pass | select-all written for her at her request; header click clears other pages' ticks (simplified on her request) |
 | 17 | Bulk actions | done | 2026-12-27 | tsc, lint, prettier clean; she saw bulk delete and status change work | mock handlers partly written for her; useMutation shown, she wrote most of the status one |
-| 18 | Notifications | not started | | | |
+| 18 | Notifications | done | 2026-12-27 | tsc, lint, prettier clean; effect dependencies read; she saw messages show and vanish; explained Query vs Redux | she wrote the slice and the auto-hide effect |
 | 19 | Dashboard layout | not started | | | |
 | 20 | KPI cards | not started | | | |
 | 21 | Time-series chart | not started | | | |

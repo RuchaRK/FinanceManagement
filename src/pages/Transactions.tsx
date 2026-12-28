@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import type { Transaction, TransactionsResponse } from "@/types/finance";
 import { tableFeatures, useTable, type ColumnDef } from "@tanstack/react-table";
@@ -12,6 +12,7 @@ import {
 } from "../features/transactionFilters";
 
 import { useMutation, useQueryClient } from "@tanstack/react-query";
+import { clearMessage, showMessage } from "@/features/notifications";
 
 const emptyList: Transaction[] = [];
 
@@ -63,6 +64,8 @@ export const Transactions = () => {
 
   const dateTo = useAppSelector((state) => state.transactionFilter.dateTo);
 
+  const message = useAppSelector((state) => state.notify.message);
+
   const debounceSearch = useDebounce(searchInput, 500);
 
   const dispatch = useAppDispatch();
@@ -112,9 +115,11 @@ export const Transactions = () => {
         throw new Error("Delete Failed");
       }
     },
-    onSuccess: () => {
+    onSuccess: (_, ids) => {
       queryClient.invalidateQueries({ queryKey: ["transactions"] });
       setCheckedIds([]);
+
+      dispatch(showMessage(`Rows Deleted - ${ids.length}`));
     },
   });
 
@@ -128,11 +133,17 @@ export const Transactions = () => {
         throw new Error("Changing status failed");
       }
     },
-    onSuccess: () => {
+    onSuccess: (_, ids) => {
       queryClient.invalidateQueries({ queryKey: ["transactions"] });
       setCheckedIds([]);
+      dispatch(showMessage("Rows Completed - " + ids.length));
     },
   });
+
+  useEffect(() => {
+    const timer = setTimeout(() => dispatch(clearMessage()), 3000);
+    return () => clearTimeout(timer);
+  }, [message, dispatch]);
 
   if (isPending) {
     return <h2> Loading ♻️♻️♻️ .....</h2>;
@@ -163,6 +174,7 @@ export const Transactions = () => {
         onClick={() => {
           setSearchInput("");
           setPage(1);
+          dispatch(clearMessage());
         }}
       >
         ClearFilter
@@ -356,11 +368,13 @@ export const Transactions = () => {
           Clear filter
         </button>
         <h3>{checkedIds.length} rows selected.</h3>
+        {message && <p>{message}</p>}
         <button
           disabled={checkedIds.length === 0 || deleteMutation.isPending}
-          onClick={() => deleteMutation.mutate(checkedIds)}
+          onClick={() => {
+            deleteMutation.mutate(checkedIds);
+          }}
         >
-          {" "}
           Delete the selected rows.
         </button>
         <button

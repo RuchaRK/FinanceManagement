@@ -1,5 +1,22 @@
 # Session log
 
+## 2026-12-28 (Day 19, dashboard layout)
+**Planned today:**
+- [ ] Commit Day 18
+- [ ] Four summary cards with fixed numbers
+- [ ] Two empty chart boxes below
+- [ ] CSS grid for both rows
+
+## 2026-12-27 (Day 18, notifications)
+**Planned today:**
+- [x] Notifications slice + store (she wrote it; tsc, lint, prettier clean)
+- [x] "Rows deleted - N" message (she saw it)
+- [x] Message after "Mark as completed" (line 139 read)
+- [x] Message disappears after 3 s (she wrote it, saw it; dependencies added; tsc, lint, prettier clean)
+**Stuck on:** nothing open.
+**Next time start with:** commit Day 18; then Day 19 (dashboard grid, static numbers).
+**Learned / slips:** slice, reading `state.notify.message`, `onSuccess: (_, ids)`. Slips: dispatched before success; `{ && }` outside JSX.
+
 ## 2026-12-27 (Day 17 done)
 **Planned today:**
 - [x] Bulk status change (tsc, lint, prettier clean; she saw it work)
