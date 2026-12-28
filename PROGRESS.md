@@ -1,6 +1,6 @@
 # Progress
 
-**15 / 48 done · 31% · Current day: next is Day 19 (dashboard layout) · Updated: 2026-12-27**
+**17 / 48 done · 35% · Current day: next is Day 21 (time-series chart) · Updated: 2026-12-28**
 
 ## Days
 | Day | Goal | Status | Date done | Verified how | Notes |
@@ -29,8 +29,8 @@
 | 16 | Row selection | done | 2026-12-26 | tsc, lint, prettier clean; no console.log; she reported all 3 browser checks pass | select-all written for her at her request; header click clears other pages' ticks (simplified on her request) |
 | 17 | Bulk actions | done | 2026-12-27 | tsc, lint, prettier clean; she saw bulk delete and status change work | mock handlers partly written for her; useMutation shown, she wrote most of the status one |
 | 18 | Notifications | done | 2026-12-27 | tsc, lint, prettier clean; effect dependencies read; she saw messages show and vanish; explained Query vs Redux | she wrote the slice and the auto-hide effect |
-| 19 | Dashboard layout | not started | | | |
-| 20 | KPI cards | not started | | | |
+| 19 | Dashboard layout | done | 2026-12-28 | files read; tsc, lint, prettier clean; she saw 4 cards in a row and 2 boxes below | she wrote all of it; key added |
+| 20 | KPI cards | done | 2026-12-28 | tsc, lint, prettier clean; she saw 3 green, 1 red | she wrote useQuery and Card; previous values and type added for her; loading is plain text, no skeleton yet |
 | 21 | Time-series chart | not started | | | |
 | 22 | Category breakdown | not started | | | |
 | 23 | Recent transactions | not started | | | |
@@ -66,6 +66,7 @@
 | Day | Slip | Came back? |
 | --- | --- | --- |
 | A1 | Stray capital in a field name (`Amount`, then `cardNUmber`) | yes, same day |
+| 19 | Missing `key` on a mapped list | watch: known recurring slip |
 | 2 | Missing closing `}` (Transfer.tsx) | no |
 | 2 | Copied page text not changed (Login.tsx) | no |
 

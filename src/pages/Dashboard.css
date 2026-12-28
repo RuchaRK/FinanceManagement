@@ -1,0 +1,16 @@
+.cardsInfo {
+  display: grid;
+  grid-template-columns: 200px 200px 200px 200px;
+  gap: 0 24px;
+  border: 1px solid orange;
+  padding: 12px;
+  margin: 12px;
+}
+
+.chartsInfo {
+  display: grid;
+  grid-template-columns: 300px 300px;
+  gap: 0 32px;
+  border: 1px solid rgb(255, 0, 34);
+  padding: 16px;
+}

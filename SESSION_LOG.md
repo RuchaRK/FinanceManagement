@@ -1,11 +1,23 @@
 # Session log
 
+## 2026-12-28 (Day 20, KPI cards)
+**Planned today:**
+- [x] Fetch `/api/dashboard/summary` with useQuery, loading and error
+- [x] Cards show the fetched numbers
+- [x] Change vs previous period in green/red (needs previous values in summary.json)
+**Done:** Day 20.
+**Next time start with:** commit; Day 21 (line chart with Recharts).
+**Learned / slips:** response body read once; await; `===` vs `&&`; unsaved file.
+
 ## 2026-12-28 (Day 19, dashboard layout)
 **Planned today:**
-- [ ] Commit Day 18
-- [ ] Four summary cards with fixed numbers
-- [ ] Two empty chart boxes below
-- [ ] CSS grid for both rows
+- [x] Commit Day 18
+- [x] Four summary cards with fixed numbers
+- [x] Two empty chart boxes below
+- [x] CSS grid for both rows
+**Done:** Day 19, written by her.
+**Next time start with:** commit; then Day 20 (fetch summary with useQuery, loading state).
+**Learned / slips:** CSS grid columns; slip: missing `key`.
 
 ## 2026-12-27 (Day 18, notifications)
 **Planned today:**

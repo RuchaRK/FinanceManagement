@@ -45,4 +45,10 @@ export type DashboardSummary = {
   totalExpense: number;
   totalSavings: number;
   pendingPayment: number;
+  previous: {
+    totalIncome: number;
+    totalExpense: number;
+    totalSavings: number;
+    pendingPayment: number;
+  };
 };

@@ -48,8 +48,8 @@ Done when: page, size, sort, search each trigger one API call; no crash on empty
 Done when: filter, select, bulk action, see a message. Explain TanStack Query vs Redux.
 
 ## Week 4: Dashboard
-- [ ] **Day 19, layout:** grid from Figma (cards top, charts below), static numbers.
-- [ ] **Day 20, KPI cards:** fetch summary, skeleton while loading, change vs previous period in green/red.
+- [x] **Day 19, layout:** grid from Figma (cards top, charts below), static numbers.
+- [x] **Day 20, KPI cards:** fetch summary, skeleton while loading, change vs previous period in green/red.
 - [ ] **Day 21, time-series chart:** Recharts line/area, 7d/30d/90d toggle changes query key.
 - [ ] **Day 22, category breakdown:** donut or bar with tooltip and legend, Figma colors.
 - [ ] **Day 23, recent transactions:** reuse query with limit 5, link to full page.
