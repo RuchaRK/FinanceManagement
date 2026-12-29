@@ -1,16 +1,14 @@
 .cardsInfo {
   display: grid;
-  grid-template-columns: 200px 200px 200px 200px;
-  gap: 0 24px;
-  border: 1px solid orange;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 24px;
   padding: 12px;
   margin: 12px;
 }
 
 .chartsInfo {
   display: grid;
-  grid-template-columns: 300px 300px;
-  gap: 0 32px;
-  border: 1px solid rgb(255, 0, 34);
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 32px;
   padding: 16px;
 }

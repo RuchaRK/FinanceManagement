@@ -38,21 +38,27 @@ export const SpendingChart = () => {
   }
 
   return (
-    <div style={{ width: "100%", height: 300 }}>
-      <select onChange={(e) => setRange(e.target.value)} value={range}>
-        <option value="7d">7d</option>
-        <option value="30d">30d</option>
-        <option value="90d"> 90d</option>
-      </select>
-      <ResponsiveContainer>
-        <LineChart data={data}>
-          <CartesianGrid strokeDasharray="3 3" />
-          <XAxis dataKey="day" />
-          <YAxis />
-          <Tooltip />
-          <Line type="monotone" dataKey="amount" stroke="#4f46e5" />
-        </LineChart>
-      </ResponsiveContainer>
+    <div>
+      {data.length === 0 ? (
+        <h2>No Data to load yet...</h2>
+      ) : (
+        <div style={{ width: "100%", height: 300 }}>
+          <select onChange={(e) => setRange(e.target.value)} value={range}>
+            <option value="7d">7d</option>
+            <option value="30d">30d</option>
+            <option value="90d"> 90d</option>
+          </select>
+          <ResponsiveContainer>
+            <LineChart data={data}>
+              <CartesianGrid strokeDasharray="3 3" />
+              <XAxis dataKey="day" />
+              <YAxis />
+              <Tooltip />
+              <Line type="monotone" dataKey="amount" stroke="#4f46e5" />
+            </LineChart>
+          </ResponsiveContainer>
+        </div>
+      )}
     </div>
   );
 };

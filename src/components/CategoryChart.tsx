@@ -43,20 +43,26 @@ export const CategoryChart = () => {
 
   return (
     <div>
-      <div style={{ height: 300 }}>
-        <ResponsiveContainer>
-          <PieChart>
-            <Pie
-              data={slices}
-              dataKey="amount"
-              nameKey="category"
-              innerRadius={60}
-            />
-            <Tooltip />
-            <Legend />
-          </PieChart>
-        </ResponsiveContainer>
-      </div>
+      {data.length === 0 ? (
+        <h2>No data to show yet...</h2>
+      ) : (
+        <div>
+          <div style={{ height: 300 }}>
+            <ResponsiveContainer>
+              <PieChart>
+                <Pie
+                  data={slices}
+                  dataKey="amount"
+                  nameKey="category"
+                  innerRadius={60}
+                />
+                <Tooltip />
+                <Legend />
+              </PieChart>
+            </ResponsiveContainer>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

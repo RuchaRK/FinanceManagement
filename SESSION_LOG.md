@@ -1,5 +1,15 @@
 # Session log
 
+## 2026-12-29 (Day 24, dashboard polish)
+**Planned today:**
+- [x] SummaryCards.tsx: move cards and their query out of Dashboard
+- [x] Empty message in both charts and recent list
+- [x] Dashboard.css: flexible columns, remove test borders (written for her)
+- [x] Break one URL, confirm the rest of the page stays, then undo
+**Done:** Day 24, week 4 (Dashboard) complete.
+**Next time start with:** commit; then Day 25 (Zod schema for the transfer form).
+**Learned / slips:** `length` is for lists, not objects; each widget fails on its own.
+
 ## 2026-12-29 (Day 23, recent transactions)
 **Planned today:**
 - [x] Mock API sorts by date (written for her)

@@ -26,16 +26,22 @@ export const RecentTransactions = () => {
   if (isError) {
     return <h2>{error.message}</h2>;
   }
-  console.log(data);
+
   return (
     <div>
-      <h2>Recent Transactions</h2>
-      {data.data.map((item) => (
-        <h4 key={item.id}>
-          {item.name} - {item.date} - {item.amount}
-        </h4>
-      ))}
-      <Link to="/transactions">View All</Link>
+      {data.data.length === 0 ? (
+        <h2>No Data to show yet </h2>
+      ) : (
+        <div>
+          <h2>Recent Transactions</h2>
+          {data.data.map((item) => (
+            <h4 key={item.id}>
+              {item.name} - {item.date} - {item.amount}
+            </h4>
+          ))}
+          <Link to="/transactions">View All</Link>
+        </div>
+      )}
     </div>
   );
 };

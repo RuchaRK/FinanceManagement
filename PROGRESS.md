@@ -1,6 +1,6 @@
 # Progress
 
-**20 / 48 done · 42% · Current day: next is Day 24 (dashboard polish) · Updated: 2026-12-29**
+**21 / 48 done · 44% · Current day: next is Day 25 (Zod transfer schema) · Updated: 2026-12-29**
 
 ## Days
 | Day | Goal | Status | Date done | Verified how | Notes |
@@ -34,7 +34,7 @@
 | 21 | Time-series chart | done | 2026-12-29 | tsc, lint, prettier clean; she saw the line change with the range, no red in console | she wrote useQuery, state and dropdown; mock data, endpoint and the URL backtick fix done for her |
 | 22 | Category breakdown | done | 2026-12-29 | tsc, lint, prettier clean; she saw donut, tooltip, legend, no red in console | she wrote useQuery and the basic pie; endpoint, type, colours, tooltip and legend written for her and explained |
 | 23 | Recent transactions | done | 2026-12-29 | tsc, lint, prettier clean; she saw 5 rows newest first, View All works, no red | she wrote all of the component; date sort added to the mock API for her |
-| 24 | Dashboard polish | not started | | | |
+| 24 | Dashboard polish | done | 2026-12-29 | files read; tsc, lint, prettier clean; she reported all 4 points work | she wrote SummaryCards split and empty states; responsive CSS written for her and explained |
 | 25 | Zod transfer schema | not started | | | |
 | 26 | Transfer form | not started | | | |
 | 27 | Transfer submit | not started | | | |
@@ -75,6 +75,7 @@
 - 2026-12-29 (22): one `Pie` per item with `map`; `dataKey`/`nameKey` given values instead of field names.
 
 ## Open items
+- 2026-12-29: Week 4 'range switch updates every widget' not met: only the line chart uses the range. Her call whether to change it.
 - 2026-12-20: sort is still client-side, so it only sorts the 3 rows on the current page. Needs server-side sort (sortBy + order in URL, queryKey and handler; manual sorting in TanStack Table). Her call: do it next, before Redux (Day 13, tomorrow). DONE 2026-12-21 (tsc, lint, prettier clean; she confirmed 4 browser checks).
 - 2026-12-16: she asked to add interview training to PLAN.md (JavaScript, recall, talk, later problem solving and mocks). Project order unchanged.
 - Rewrite drill (her request): write `useDebounce` from a blank page (wait, cancel, repeat) on 2026-12-16, 2026-12-18 and 2026-12-22. Remind her at session start; tick each. [x] 1 done 2026-12-17. [x] 2 done 2026-12-20 (useDebouncePractise.tsx; tsc, lint, prettier clean; needed 3 fixes: cleanup function, types, example as comment). [x] 3 done 2026-12-21 (logic right first try; written as .jsx so no types checked).
