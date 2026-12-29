@@ -2,6 +2,7 @@ import { http, HttpResponse } from "msw";
 import cards from "./data/cards.json";
 import insights from "./data/insights.json";
 import invoices from "./data/invoices.json";
+import spending from "./data/spending.json";
 import summary from "./data/summary.json";
 import transactions from "./data/transactions.json";
 
@@ -91,4 +92,14 @@ export const handlers = [
   http.get("/api/invoices", () => HttpResponse.json(invoices)),
   http.get("/api/insights", () => HttpResponse.json(insights)),
   http.get("/api/dashboard/summary", () => HttpResponse.json(summary)),
+  http.get("/api/dashboard/spending", ({ request }) => {
+    const range = new URL(request.url).searchParams.get("range");
+    const points =
+      range === "30d"
+        ? spending["30d"]
+        : range === "90d"
+          ? spending["90d"]
+          : spending["7d"];
+    return HttpResponse.json(points);
+  }),
 ];

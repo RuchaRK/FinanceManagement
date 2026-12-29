@@ -1,0 +1,64 @@
+{
+  "7d": [
+    {
+      "day": "Mon",
+      "amount": 400
+    },
+    {
+      "day": "Tue",
+      "amount": 300
+    },
+    {
+      "day": "Wed",
+      "amount": 650
+    },
+    {
+      "day": "Thu",
+      "amount": 500
+    },
+    {
+      "day": "Fri",
+      "amount": 800
+    },
+    {
+      "day": "Sat",
+      "amount": 950
+    },
+    {
+      "day": "Sun",
+      "amount": 350
+    }
+  ],
+  "30d": [
+    {
+      "day": "Week 1",
+      "amount": 2100
+    },
+    {
+      "day": "Week 2",
+      "amount": 1700
+    },
+    {
+      "day": "Week 3",
+      "amount": 2600
+    },
+    {
+      "day": "Week 4",
+      "amount": 1900
+    }
+  ],
+  "90d": [
+    {
+      "day": "Oct",
+      "amount": 7200
+    },
+    {
+      "day": "Nov",
+      "amount": 6500
+    },
+    {
+      "day": "Dec",
+      "amount": 5700
+    }
+  ]
+}

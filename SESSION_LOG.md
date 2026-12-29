@@ -1,5 +1,16 @@
 # Session log
 
+## 2026-12-28 (Day 21, time-series chart)
+**Planned today:**
+- [x] spending.json with points for 7d, 30d, 90d (written for her)
+- [x] Mock endpoint `/api/dashboard/spending?range=` (written for her)
+- [x] SpendingChart fetches with useQuery (range in queryKey), loading and error
+- [x] Chart shows in the first chart box
+- [x] 7d / 30d / 90d dropdown changes the line (no red in console)
+**Done:** Day 21.
+**Next time start with:** commit Day 21, then Day 22 (category donut or bar chart).
+**Learned / slips:** `${}` needs backticks; return type of a list is `Type[]`.
+
 ## 2026-12-28 (Day 20, KPI cards)
 **Planned today:**
 - [x] Fetch `/api/dashboard/summary` with useQuery, loading and error

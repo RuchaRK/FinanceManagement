@@ -1,3 +1,5 @@
+import { useQuery } from "@tanstack/react-query";
+import { useState } from "react";
 import {
   CartesianGrid,
   Line,
@@ -13,16 +15,35 @@ type SpendingPoint = {
   amount: number;
 };
 
-const data: Array<SpendingPoint> = [
-  { day: "Mon", amount: 400 },
-  { day: "Tue", amount: 300 },
-  { day: "Wed", amount: 650 },
-  { day: "Thu", amount: 500 },
-];
-
 export const SpendingChart = () => {
+  const [range, setRange] = useState("7d");
+  const { data, isError, error, isPending } = useQuery({
+    queryKey: ["SpendingChart", range],
+    queryFn: async (): Promise<SpendingPoint[]> => {
+      const response = await fetch(`/api/dashboard/spending?range=${range}`);
+      const result = response.json();
+      if (!response.ok) {
+        throw new Error("Request Failed");
+      }
+      return result;
+    },
+  });
+
+  if (isPending) {
+    return <h2>Loading .....</h2>;
+  }
+
+  if (isError) {
+    return <h2>{error.message}</h2>;
+  }
+
   return (
     <div style={{ width: "100%", height: 300 }}>
+      <select onChange={(e) => setRange(e.target.value)} value={range}>
+        <option value="7d">7d</option>
+        <option value="30d">30d</option>
+        <option value="90d"> 90d</option>
+      </select>
       <ResponsiveContainer>
         <LineChart data={data}>
           <CartesianGrid strokeDasharray="3 3" />
