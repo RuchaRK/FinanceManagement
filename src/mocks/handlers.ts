@@ -70,6 +70,12 @@ export const handlers = [
     });
 
     const sortedItems = filteredItems.sort((a, b) => {
+      if (sortBy === "date") {
+        if (sortDirection === "asc") {
+          return a.date > b.date ? 1 : -1;
+        }
+        return a.date < b.date ? 1 : -1;
+      }
       if (sortBy === "name") {
         if (sortDirection === "asc") {
           return a.name > b.name ? 1 : -1;

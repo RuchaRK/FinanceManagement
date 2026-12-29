@@ -3,6 +3,7 @@ import "./Dashboard.css";
 import { useQuery } from "@tanstack/react-query";
 import { SpendingChart } from "@/components/SpendingChart";
 import { CategoryChart } from "@/components/CategoryChart";
+import { RecentTransactions } from "@/components/RecentTransactions";
 
 const Card = ({
   title,
@@ -76,6 +77,9 @@ export const Dashboard = () => {
       <div className="chartsInfo">
         <SpendingChart />
         <CategoryChart />
+      </div>
+      <div>
+        <RecentTransactions />
       </div>
     </div>
   );

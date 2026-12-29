@@ -1,5 +1,16 @@
 # Session log
 
+## 2026-12-29 (Day 23, recent transactions)
+**Planned today:**
+- [x] Mock API sorts by date (written for her)
+- [x] RecentTransactions.tsx: useQuery for the latest 5, loading and error
+- [x] List shows name, date, amount (with key)
+- [x] "View all" link to the Transactions page
+- [x] Show it on the dashboard under the charts
+**Done:** Day 23, written by her.
+**Next time start with:** commit; then Day 24 (dashboard polish: empty and error states, responsive charts).
+**Learned / slips:** API list sits in `data.data`; return type fixes implicit any.
+
 ## 2026-12-29 (Day 22, category breakdown)
 **Planned today:**
 - [x] Mock endpoint `/api/dashboard/categories` (written for her)

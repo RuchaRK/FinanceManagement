@@ -1,6 +1,6 @@
 # Progress
 
-**19 / 48 done · 40% · Current day: next is Day 23 (recent transactions) · Updated: 2026-12-29**
+**20 / 48 done · 42% · Current day: next is Day 24 (dashboard polish) · Updated: 2026-12-29**
 
 ## Days
 | Day | Goal | Status | Date done | Verified how | Notes |
@@ -33,7 +33,7 @@
 | 20 | KPI cards | done | 2026-12-28 | tsc, lint, prettier clean; she saw 3 green, 1 red | she wrote useQuery and Card; previous values and type added for her; loading is plain text, no skeleton yet |
 | 21 | Time-series chart | done | 2026-12-29 | tsc, lint, prettier clean; she saw the line change with the range, no red in console | she wrote useQuery, state and dropdown; mock data, endpoint and the URL backtick fix done for her |
 | 22 | Category breakdown | done | 2026-12-29 | tsc, lint, prettier clean; she saw donut, tooltip, legend, no red in console | she wrote useQuery and the basic pie; endpoint, type, colours, tooltip and legend written for her and explained |
-| 23 | Recent transactions | not started | | | |
+| 23 | Recent transactions | done | 2026-12-29 | tsc, lint, prettier clean; she saw 5 rows newest first, View All works, no red | she wrote all of the component; date sort added to the mock API for her |
 | 24 | Dashboard polish | not started | | | |
 | 25 | Zod transfer schema | not started | | | |
 | 26 | Transfer form | not started | | | |
