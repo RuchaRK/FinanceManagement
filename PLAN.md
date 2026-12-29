@@ -51,7 +51,7 @@ Done when: filter, select, bulk action, see a message. Explain TanStack Query vs
 - [x] **Day 19, layout:** grid from Figma (cards top, charts below), static numbers.
 - [x] **Day 20, KPI cards:** fetch summary, skeleton while loading, change vs previous period in green/red.
 - [x] **Day 21, time-series chart:** Recharts line/area, 7d/30d/90d toggle changes query key.
-- [ ] **Day 22, category breakdown:** donut or bar with tooltip and legend, Figma colors.
+- [x] **Day 22, category breakdown:** donut or bar with tooltip and legend, Figma colors.
 - [ ] **Day 23, recent transactions:** reuse query with limit 5, link to full page.
 - [ ] **Day 24, polish:** empty + error state per widget, responsive charts, review week.
 Done when: range switch updates every widget; one failing request doesn't break the page.

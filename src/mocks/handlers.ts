@@ -92,6 +92,19 @@ export const handlers = [
   http.get("/api/invoices", () => HttpResponse.json(invoices)),
   http.get("/api/insights", () => HttpResponse.json(insights)),
   http.get("/api/dashboard/summary", () => HttpResponse.json(summary)),
+  http.get("/api/dashboard/categories", () => {
+    const totals: Record<string, number> = {};
+    for (const item of allTransactions) {
+      totals[item.expenseType] =
+        (totals[item.expenseType] || 0) + Number(item.amount);
+    }
+    return HttpResponse.json(
+      Object.entries(totals).map(([category, amount]) => ({
+        category,
+        amount,
+      })),
+    );
+  }),
   http.get("/api/dashboard/spending", ({ request }) => {
     const range = new URL(request.url).searchParams.get("range");
     const points =

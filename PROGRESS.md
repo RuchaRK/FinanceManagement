@@ -1,6 +1,6 @@
 # Progress
 
-**18 / 48 done · 38% · Current day: next is Day 22 (category breakdown) · Updated: 2026-12-29**
+**19 / 48 done · 40% · Current day: next is Day 23 (recent transactions) · Updated: 2026-12-29**
 
 ## Days
 | Day | Goal | Status | Date done | Verified how | Notes |
@@ -32,7 +32,7 @@
 | 19 | Dashboard layout | done | 2026-12-28 | files read; tsc, lint, prettier clean; she saw 4 cards in a row and 2 boxes below | she wrote all of it; key added |
 | 20 | KPI cards | done | 2026-12-28 | tsc, lint, prettier clean; she saw 3 green, 1 red | she wrote useQuery and Card; previous values and type added for her; loading is plain text, no skeleton yet |
 | 21 | Time-series chart | done | 2026-12-29 | tsc, lint, prettier clean; she saw the line change with the range, no red in console | she wrote useQuery, state and dropdown; mock data, endpoint and the URL backtick fix done for her |
-| 22 | Category breakdown | not started | | | |
+| 22 | Category breakdown | done | 2026-12-29 | tsc, lint, prettier clean; she saw donut, tooltip, legend, no red in console | she wrote useQuery and the basic pie; endpoint, type, colours, tooltip and legend written for her and explained |
 | 23 | Recent transactions | not started | | | |
 | 24 | Dashboard polish | not started | | | |
 | 25 | Zod transfer schema | not started | | | |
@@ -71,6 +71,8 @@
 | 2 | Copied page text not changed (Login.tsx) | no |
 
 - 2026-12-29 (21): URL with `${}` written in normal quotes instead of backticks; `Promise<Type>` where the API returns a list (`Type[]`).
+
+- 2026-12-29 (22): one `Pie` per item with `map`; `dataKey`/`nameKey` given values instead of field names.
 
 ## Open items
 - 2026-12-20: sort is still client-side, so it only sorts the 3 rows on the current page. Needs server-side sort (sortBy + order in URL, queryKey and handler; manual sorting in TanStack Table). Her call: do it next, before Redux (Day 13, tomorrow). DONE 2026-12-21 (tsc, lint, prettier clean; she confirmed 4 browser checks).

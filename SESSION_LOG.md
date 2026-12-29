@@ -1,5 +1,16 @@
 # Session log
 
+## 2026-12-29 (Day 22, category breakdown)
+**Planned today:**
+- [x] Mock endpoint `/api/dashboard/categories` (written for her)
+- [x] CategoryChart.tsx: useQuery, loading and error
+- [x] Donut chart with a colour per category (colours, type written for her)
+- [x] Tooltip and legend
+- [x] Show it in the second chart box
+**Done:** Day 22.
+**Next time start with:** commit; then Day 23 (recent transactions, limit 5).
+**Learned / slips:** one `Pie` draws all slices; `dataKey` is the field name; `%` wraps round.
+
 ## 2026-12-28 (Day 21, time-series chart)
 **Planned today:**
 - [x] spending.json with points for 7d, 30d, 90d (written for her)
