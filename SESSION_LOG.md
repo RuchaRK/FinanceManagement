@@ -1,5 +1,26 @@
 # Session log
 
+## 2026-12-30 (Day 26, Transfer form)
+**Planned today:**
+- [ ] Commit Day 25, then tidy the 3 error messages (spelling)
+- [x] Transfer.tsx: useFormik with the four starting values; recipient input + submit button, log the values
+- [x] Connect transferSchema; recipient error shows only after touch
+- [x] Add account, amount and note, each with label and error
+**Done:** Day 26. Checks clean; she saw errors show and submit work.
+**Stuck on:** reading `Partial<Record<keyof T, string>>` and the validate loop.
+**Next time start with:** fix 3 error message spellings, commit, then Day 27 (submit with useMutation).
+**Learned / slips:** schema (runs) vs type (label only); number inputs need `type="number"`.
+
+## 2026-12-30 (Day 25, Zod transfer schema)
+**Planned today:**
+- [x] New file src/features/transferSchema.ts with recipient, account, amount, note
+- [x] A rule and a plain error message for each field
+- [x] Export the form type with z.infer
+- [x] Try one good and one bad object with safeParse, then remove the test
+**Done:** Day 25. Checks clean; good object passes, bad one shows the messages.
+**Next time start with:** commit; then Day 26 (Transfer form), recipient input first.
+**Learned / slips:** `z.string()` needs a value in quotes; number `.min` checks the value, not digit count. Message spelling still to tidy.
+
 ## 2026-12-29 (Day 24, dashboard polish)
 **Planned today:**
 - [x] SummaryCards.tsx: move cards and their query out of Dashboard

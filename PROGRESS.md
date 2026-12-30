@@ -1,6 +1,6 @@
 # Progress
 
-**21 / 48 done · 44% · Current day: next is Day 25 (Zod transfer schema) · Updated: 2026-12-29**
+**23 / 48 done · 48% · Current day: next is Day 27 (Transfer submit) · Updated: 2026-12-30**
 
 ## Days
 | Day | Goal | Status | Date done | Verified how | Notes |
@@ -35,8 +35,8 @@
 | 22 | Category breakdown | done | 2026-12-29 | tsc, lint, prettier clean; she saw donut, tooltip, legend, no red in console | she wrote useQuery and the basic pie; endpoint, type, colours, tooltip and legend written for her and explained |
 | 23 | Recent transactions | done | 2026-12-29 | tsc, lint, prettier clean; she saw 5 rows newest first, View All works, no red | she wrote all of the component; date sort added to the mock API for her |
 | 24 | Dashboard polish | done | 2026-12-29 | files read; tsc, lint, prettier clean; she reported all 4 points work | she wrote SummaryCards split and empty states; responsive CSS written for her and explained |
-| 25 | Zod transfer schema | not started | | | |
-| 26 | Transfer form | not started | | | |
+| 25 | Zod transfer schema | done | 2026-12-30 | tsc, lint, prettier clean; schema run with one good object (passes) and one bad (her messages) | she wrote the schema and type; account regex line shown to her |
+| 26 | Transfer form | done | 2026-12-30 | tsc, lint, prettier clean; file read; she saw all errors show and submit log values | she wrote the form and error messages; validate line 11 and recipient error block written for her; own validate, no adapter |
 | 27 | Transfer submit | not started | | | |
 | 28 | Cards page | not started | | | |
 | 29 | Add-card modal | not started | | | |
@@ -59,6 +59,7 @@
 | --- | --- |
 
 ## Slips
+- 2026-12-30 (26): mixed up schema `transferSchema` with type `TransferSchemas`; `=` where `:` was needed; number field started as `""`; number input without `type="number"`.
 - 2026-12-25 (14/15): `null` vs `""` after a default change; `||` where `&&` was needed; `onClick` on select/input instead of `onChange`; file created with no `.ts` extension; `value="bills"` vs data `"Bills"` (case mismatch); `push[...]` instead of `push(...)`.
 - 2026-12-21 (sort): compared sortBy (column) with 'asc' (direction); sorted the original data before filtering; `setPage(1)` on search got lost.
 - 2026-12-20 (12): search filtered only the current page's rows in the browser after pagination; moved to server. Also `transactions?.data` on a plain array.
@@ -73,6 +74,8 @@
 - 2026-12-29 (21): URL with `${}` written in normal quotes instead of backticks; `Promise<Type>` where the API returns a list (`Type[]`).
 
 - 2026-12-29 (22): one `Pie` per item with `map`; `dataKey`/`nameKey` given values instead of field names.
+
+- 2026-12-30 (25): `.min`/`.max` on a number used to mean digit count; field spelled `receipient`.
 
 ## Open items
 - 2026-12-29: Week 4 'range switch updates every widget' not met: only the line chart uses the range. Her call whether to change it.

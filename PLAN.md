@@ -57,8 +57,8 @@ Done when: filter, select, bulk action, see a message. Explain TanStack Query vs
 Done when: range switch updates every widget; one failing request doesn't break the page.
 
 ## Week 5: Transfer and Cards forms
-- [ ] **Day 25, Zod schema:** recipient, account, amount > 0, note; form type via `z.infer`.
-- [ ] **Day 26, Transfer form:** Formik + Zod, errors after touch. Check current Formik/Zod adapter before installing.
+- [x] **Day 25, Zod schema:** recipient, account, amount > 0, note; form type via `z.infer`.
+- [x] **Day 26, Transfer form:** Formik + Zod, errors after touch. Check current Formik/Zod adapter before installing.
 - [ ] **Day 27, submit:** `useMutation`, disabled button while sending, Redux toast, refresh transactions.
 - [ ] **Day 28, Cards page:** fetch cards, Figma card style.
 - [ ] **Day 29, add-card modal:** Formik + Zod (number, expiry, name); closes on Escape and outside click; no background scroll.
